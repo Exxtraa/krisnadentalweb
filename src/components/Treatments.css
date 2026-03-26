@@ -1,0 +1,280 @@
+.treatments-section {
+  padding: 6rem 0;
+  background-color: #f6f7f9;
+  position: relative;
+}
+
+.text-dark {
+  color: var(--text-dark);
+}
+
+.treatments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.treatment-card {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.treatment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.treatment-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: var(--bg-alt);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.treatment-card:hover .treatment-icon {
+  background: var(--primary);
+  color: white;
+  transform: scale(1.1);
+}
+
+.treatment-title {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+}
+
+.treatment-desc {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.read-more-pill {
+  background: #112240;
+  /* Dark navy */
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 0.5rem 1.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.read-more-pill:hover {
+  background: var(--primary);
+  transform: translateY(-2px);
+}
+
+.treatments-masonry {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.2rem;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.masonry-col {
+  width: min(23vw, 330px);
+  min-width: 225px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+.col-offset-top {
+  margin-top: 0.25rem;
+}
+
+.col-offset-bottom {
+  margin-top: 19.7rem;
+}
+
+.treatments-masonry .col-offset-bottom {
+  margin-right: clamp(1.2rem, 5vw, 5.5rem);
+}
+
+.treatments-masonry .col-offset-top {
+  margin-left: clamp(1.2rem, 5vw, 5.5rem);
+}
+
+.center-title-wrapper {
+  position: static;
+  transform: none;
+  margin-bottom: 1.5rem;
+  z-index: 3;
+  pointer-events: none;
+  text-align: center;
+}
+
+.center-title {
+  color: #3a495a;
+  font-size: clamp(1.8rem, 2.8vw, 3rem);
+  font-weight: 800;
+  line-height: 1;
+  text-shadow: 0 4px 10px rgba(255, 255, 255, 0.95);
+}
+
+.treatment-card {
+  min-height: 300px;
+  padding: 1.05rem 1rem 1rem;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.07);
+  background: rgba(255, 255, 255, 0.94);
+}
+
+.treatment-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.9) 0%,
+      rgba(255, 255, 255, 0.78) 48%,
+      rgba(255, 255, 255, 0.3) 100%
+    ),
+    var(--card-bg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+.treatment-title,
+.treatment-desc,
+.read-more-pill {
+  position: relative;
+  z-index: 1;
+}
+
+.treatment-title {
+  font-size: 1.42rem;
+  line-height: 1.06;
+  margin-bottom: 0.35rem;
+}
+
+.treatment-desc {
+  font-size: 0.56rem;
+  line-height: 1.25;
+  color: #4c5968;
+  margin-bottom: 0.6rem;
+}
+
+.read-more-pill {
+  margin-top: auto;
+  margin-bottom: 0.15rem;
+  font-size: 0.52rem;
+  padding: 0.28rem 1.1rem;
+  letter-spacing: 0.15px;
+  text-transform: none;
+}
+
+.treatment-preventive {
+  --card-bg: url('/Screenshot 2026-03-27 010233.png');
+}
+
+.treatment-cosmetic {
+  --card-bg: url('/Screenshot 2026-03-27 010258.png');
+}
+
+.treatment-orthodontics {
+  --card-bg: url('/Screenshot 2026-03-27 010314.png');
+}
+
+.treatment-oral {
+  --card-bg: url('/Screenshot 2026-03-27 010241.png');
+}
+
+.treatment-pediatric {
+  --card-bg: url('/Screenshot 2026-03-27 010322.png');
+}
+
+.treatment-implants {
+  --card-bg: url('/Screenshot 2026-03-27 010402.png');
+}
+
+@media (max-width: 1100px) {
+  .center-title-wrapper {
+    position: static;
+    transform: none;
+    margin-bottom: 1.2rem;
+    text-align: center;
+  }
+
+  .treatments-masonry {
+    flex-wrap: wrap;
+  }
+
+  .masonry-col,
+  .col-offset-top,
+  .col-offset-bottom {
+    margin-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .masonry-col {
+    width: calc(50% - 0.5rem);
+    min-width: 220px;
+  }
+
+  .treatment-title {
+    font-size: 1.1rem;
+  }
+
+  .treatment-desc {
+    font-size: 0.72rem;
+    line-height: 1.3;
+  }
+
+  .read-more-pill {
+    font-size: 0.62rem;
+    padding: 0.3rem 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .masonry-col {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .treatment-card {
+    min-height: 245px;
+  }
+
+  .treatment-title {
+    font-size: 1.1rem;
+  }
+
+  .treatment-desc {
+    font-size: 0.72rem;
+    line-height: 1.3;
+  }
+
+  .read-more-pill {
+    font-size: 0.62rem;
+    padding: 0.3rem 1rem;
+  }
+}

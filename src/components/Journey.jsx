@@ -1,0 +1,58 @@
+import React, { useState } from 'react';
+import './Journey.css';
+
+const journeySteps = [
+  { id: '01', title: 'Consultation', text: 'We begin with a comprehensive evaluation of your oral health, discuss your goals, and answer any questions you may have about potential treatments.' },
+  { id: '02', title: 'Diagnosis & Plan', text: 'Using advanced imaging and diagnostic tools, we create a personalized treatment plan tailored specifically to your unique dental needs.' },
+  { id: '03', title: 'Treatment', text: 'Our experienced team performs your treatments with precision and care, ensuring your comfort throughout the entire process.' },
+  { id: '04', title: 'Follow-Up Care', text: 'We provide detailed aftercare instructions and schedule follow-up visits to monitor your healing and maintain your beautiful results.' }
+];
+
+const Journey = () => {
+  const [activeStep, setActiveStep] = useState('01');
+
+  return (
+    <section className="journey-section">
+      <div className="container">
+        <h2 className="section-title text-dark">Your Treatment Journey</h2>
+        
+        <div className="journey-content-wrapper">
+          <div className="journey-list fade-in">
+            {journeySteps.map((step) => (
+              <div 
+                key={step.id} 
+                className={`journey-item ${activeStep === step.id ? 'active' : ''}`}
+                onClick={() => setActiveStep(step.id)}
+              >
+                <div className="journey-item-header">
+                  <span className="step-number">{step.id}</span>
+                  <h3 className="step-title">{step.title}</h3>
+                </div>
+                {activeStep === step.id && (
+                  <div className="journey-item-body fade-in">
+                    <p>{step.text}</p>
+                    <button className="read-more-pill mt-3">Read More</button>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+
+          <div className="journey-image fade-in">
+            <div className="image-circle-wrapper">
+              <img src="/consultation.png" alt="Doctor Consultation" className="circle-img" />
+            </div>
+            {/* The small floating thumbnails shown in target img could go here */}
+            <div className="floating-thumbnails">
+               <img src="/consultation.png" className="thumb thumb-1" alt="" />
+               <img src="/consultation.png" className="thumb thumb-2" alt="" />
+               <img src="/consultation.png" className="thumb thumb-3" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Journey;

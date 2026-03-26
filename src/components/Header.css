@@ -1,0 +1,168 @@
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease;
+  background: transparent;
+}
+
+.top-bar {
+  background: rgba(10, 25, 47, 0.8);
+  backdrop-filter: blur(10px);
+  color: #ccc;
+  font-size: 0.85rem;
+  padding: 0.5rem 0;
+  transition: all 0.3s ease;
+}
+
+.top-bar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contact-info-top span {
+  margin-right: 20px;
+}
+
+.social-links-top {
+  display: flex;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.social-links-top svg:hover {
+  color: var(--secondary);
+}
+
+.main-nav {
+  padding: 1.5rem 0;
+  transition: all 0.3s ease;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.nav-links a:hover {
+  color: var(--secondary);
+}
+
+.nav-btn {
+  background: white;
+  color: var(--primary);
+  border-radius: 0;
+}
+
+.nav-btn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.mobile-toggle {
+  display: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Scrolled State */
+.header.scrolled {
+  background: white;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.header.scrolled .top-bar {
+  height: 0;
+  padding: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.header.scrolled .main-nav {
+  padding: 1rem 0;
+}
+
+.header.scrolled .nav-links a {
+  color: var(--text-dark);
+}
+
+.header.scrolled .nav-links a:hover {
+  color: var(--primary);
+}
+
+.header.scrolled .nav-btn {
+  background: var(--primary);
+  color: white;
+}
+
+.header.scrolled .mobile-toggle {
+  color: var(--text-dark);
+}
+
+@media (max-width: 992px) {
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    padding: 2rem;
+    gap: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transform: translateY(-20px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-links a, .header.scrolled .nav-links a {
+    color: var(--text-dark);
+  }
+
+  .nav-btn {
+    width: 100%;
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .top-bar-inner {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
