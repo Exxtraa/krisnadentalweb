@@ -68,7 +68,7 @@ const Results = () => {
           </div>
         </div>
         <div className="text-center button-container">
-          <button className="btn-outline white-btn">Book Appointment</button>
+          <a href="#book-now" className="btn-outline white-btn">Book Appointment</a>
         </div>
       </div>
     </section>

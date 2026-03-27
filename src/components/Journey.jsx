@@ -40,7 +40,7 @@ const Journey = () => {
 
           <div className="journey-image fade-in">
             <div className="image-circle-wrapper">
-              <img src="/consultation.png" alt="Doctor Consultation" className="circle-img" />
+              <img src="/11.jpg" alt="Doctor Consultation" className="circle-img" />
             </div>
             {/* The small floating thumbnails shown in target img could go here */}
             <div className="floating-thumbnails">

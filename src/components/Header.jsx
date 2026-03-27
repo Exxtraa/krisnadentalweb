@@ -19,8 +19,8 @@ const Header = () => {
       <div className="top-bar">
         <div className="container top-bar-inner">
           <div className="contact-info-top">
-            <span>📍 123 Brooklyn, New York, 114115, US</span>
-            <span>✉️ contact@dental362.com</span>
+            <span>📍Shop 65, Jagatpura, Jaipur, Rajasthan 302017</span>
+            <span>✉️ contact@Dental365.com</span>
           </div>
           <div className="social-links-top">
             <Globe size={16} />
@@ -34,16 +34,16 @@ const Header = () => {
         <div className="container nav-inner">
           <div className="logo">
             <Stethoscope size={32} color={scrolled ? 'var(--primary)' : 'white'} />
-            <span style={{ color: scrolled ? '#000' : 'white' }}>DENTAL 362</span>
+            <span style={{ color: scrolled ? '#000' : 'white' }}>Demo 365</span>
           </div>
           
           <div className={`nav-links ${menuOpen ? 'open' : ''}`}>
             <a href="#home">Home</a>
             <a href="#services">Services</a>
             <a href="#doctors">Doctors</a>
-            <a href="#blog">Blog</a>
+            <a href="#blog">Customers</a>
             <a href="#pages">Pages</a>
-            <button className="btn-primary nav-btn">Find Schedule</button>
+            <a href="#book-now" className="btn-primary nav-btn">Find Schedule</a>
           </div>
 
           <div className="mobile-toggle" onClick={() => setMenuOpen(!menuOpen)}>

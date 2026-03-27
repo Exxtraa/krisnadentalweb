@@ -7,7 +7,7 @@ const Hero = () => {
     <section id="home" className="hero-section">
       <div className="hero-overlay"></div>
       <div className="hero-content">
-        <h3 className="hero-subtitle fade-in">DENTAL 362 CARE FOR</h3>
+        <h3 className="hero-subtitle fade-in">Demo 365 CARE FOR</h3>
         <h1 className="hero-title fade-in">YOUR NEW<br /><span className="highlight">SMILE</span></h1>
       </div>
 
@@ -23,7 +23,7 @@ const Hero = () => {
           <ArrowRight className="arrow-icon" size={16} />
         </div>
 
-        <div className="info-box">
+        <a href="#book-now" className="info-box booking-link">
           <div className="info-text">
             <h3>Book an Appointment</h3>
             <p>Schedule your visit</p>
@@ -32,13 +32,13 @@ const Hero = () => {
             <Calendar className="info-icon" />
           </div>
           <ArrowRight className="arrow-icon" size={16} />
-        </div>
+        </a>
 
         <div className="info-box primary-bg">
           <div className="info-text">
             <h3>Emergency Service</h3>
             <p>EMERGENCY LINE 24/7</p>
-            <h4 className="phone-number">1 (990) 855-777</h4>
+            <h4 className="phone-number">+91 89554877**</h4>
           </div>
           <div className="info-icon-wrapper">
             <Phone className="info-icon primary-color" />

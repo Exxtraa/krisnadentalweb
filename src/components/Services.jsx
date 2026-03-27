@@ -22,22 +22,17 @@ const Services = () => {
         <div className="shape-grid fade-in">
           <div className="shape-item shape-circle">
             {/* Using hero as placeholder */}
-            <img src="/hero.png" alt="Care" />
+            <img src="/4.jpg" alt="Care" />
           </div>
           <div className="shape-item shape-arch-bottom">
-            <img src="/consultation.png" alt="Patient" />
+            <img src="/6.jpg" alt="Patient" />
           </div>
           <div className="shape-item shape-square-rounded">
-            <img src="/teeth.png" alt="Implant" />
+            <img src="/unnamed2.jpg" alt="Implant" />
           </div>
           <div className="shape-item shape-arch-top overlay-item">
-            <img src="/treatment.png" alt="Vision" />
-            <div className="vision-overlay">
-              <h4>Our Vision</h4>
-              <button className="play-btn">
-                <Play size={16} fill="white" />
-              </button>
-            </div>
+            <img src="/unnamed3.jpg" alt="Vision" />
+            
           </div>
         </div>
 
@@ -53,12 +48,12 @@ const Services = () => {
 
           <div className="spec-content">
             <div className="spec-main-image-wrapper">
-              <img src="/treatment.png" alt="Specialized Treatment" className="spec-main-img shape-arch-custom" />
+              <img src="/5.jpg" alt="Specialized Treatment" className="spec-main-img shape-arch-custom" />
             </div>
             
             <div className="spec-list-grid">
               <div className="spec-list-col">
-                <p>Head &amp; Neck Surgery</p>
+                <p>Teeth Whiteningy</p>
                 <p>Office Procedures</p>
                 <p>Sinus/Skull Base Surgery</p>
                 <p>Teeth Cleaning</p>

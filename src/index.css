@@ -131,4 +131,24 @@ button {
   .container {
     padding: 0 1rem;
   }
+
+  .btn-primary,
+  .btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    line-height: 1.5;
+  }
+
+  .container {
+    padding: 0 0.9rem;
+  }
+
+  h2 {
+    letter-spacing: 0;
+  }
 }

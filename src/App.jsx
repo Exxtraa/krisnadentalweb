@@ -3,8 +3,10 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import Results from './components/Results';
 import Treatments from './components/Treatments';
+import Doctors from './components/Doctors';
 import Journey from './components/Journey';
 import Services from './components/Services';
+import BookingWidget from './components/BookingWidget';
 import Footer from './components/Footer';
 
 function App() {
@@ -39,8 +41,10 @@ function App() {
       <Hero />
       <Results />
       <Treatments />
+      <Doctors />
       <Journey />
       <Services />
+      <BookingWidget />
       <Footer />
     </>
   );

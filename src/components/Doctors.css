@@ -1,0 +1,140 @@
+.doctors-section {
+  padding: 6rem 0;
+  background: linear-gradient(180deg, #f8fbff 0%, #eef5fb 100%);
+}
+
+.doctors-header {
+  text-align: center;
+  margin-bottom: 2.8rem;
+}
+
+.doctors-title {
+  font-size: clamp(2rem, 3.4vw, 2.9rem);
+  color: #1a3654;
+  margin-bottom: 0.7rem;
+}
+
+.doctors-subtitle {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #4b5f73;
+}
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+.doctor-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 119, 182, 0.12);
+  box-shadow: 0 10px 30px rgba(12, 41, 71, 0.08);
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 36px rgba(12, 41, 71, 0.13);
+}
+
+.doctor-image-wrap {
+  overflow: hidden;
+}
+
+.doctor-image {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  transform: scale(1.01);
+  transition: transform 0.45s ease;
+}
+
+.doctor-card:hover .doctor-image {
+  transform: scale(1.06);
+}
+
+.doctor-content {
+  padding: 1.4rem 1.3rem 1.5rem;
+}
+
+.doctor-name {
+  color: #132d4b;
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.doctor-role {
+  color: #0077b6;
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-bottom: 0.7rem;
+}
+
+.doctor-description {
+  color: #56687b;
+  font-size: 0.94rem;
+}
+
+@media (max-width: 900px) {
+  .doctors-section {
+    padding: 4.5rem 0;
+  }
+
+  .doctors-header {
+    margin-bottom: 2rem;
+  }
+
+  .doctors-grid {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+  }
+
+  .doctor-image {
+    height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .doctors-section {
+    padding: 3.4rem 0;
+  }
+
+  .doctors-title {
+    font-size: 1.65rem;
+  }
+
+  .doctors-subtitle {
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+
+  .doctor-card {
+    border-radius: 12px;
+  }
+
+  .doctor-image {
+    height: 220px;
+  }
+
+  .doctor-content {
+    padding: 1rem 0.95rem 1.1rem;
+  }
+
+  .doctor-name {
+    font-size: 1.08rem;
+  }
+
+  .doctor-role {
+    font-size: 0.84rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .doctor-description {
+    font-size: 0.86rem;
+    line-height: 1.5;
+  }
+}

@@ -1,0 +1,65 @@
+.booking-section {
+  padding: 5.5rem 0;
+  background: #f7fbff;
+}
+
+.booking-header {
+  text-align: center;
+  margin-bottom: 1.2rem;
+}
+
+.booking-title {
+  font-size: clamp(2rem, 3vw, 2.7rem);
+  color: #113454;
+  margin-bottom: 0.55rem;
+}
+
+.booking-subtitle {
+  color: #566a7f;
+}
+
+.booking-section .calendly-inline-widget {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(0, 31, 63, 0.12);
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .booking-section {
+    padding: 4rem 0;
+  }
+
+  .booking-header {
+    margin-bottom: 0.9rem;
+  }
+
+  .booking-subtitle {
+    font-size: 0.93rem;
+  }
+
+  .booking-section .calendly-inline-widget {
+    border-radius: 10px;
+    height: 680px;
+  }
+}
+
+@media (max-width: 480px) {
+  .booking-section {
+    padding: 3.2rem 0;
+  }
+
+  .booking-title {
+    font-size: 1.65rem;
+  }
+
+  .booking-subtitle {
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+
+  .booking-section .calendly-inline-widget {
+    border-radius: 8px;
+    height: 620px;
+  }
+}

@@ -122,13 +122,60 @@
 }
 
 @media (max-width: 1024px) {
+  .footer-section {
+    padding: 4rem 0 1.8rem;
+  }
+
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
   }
 }
 
 @media (max-width: 600px) {
+  .footer-section {
+    padding: 3.2rem 0 1.5rem;
+    font-size: 0.92rem;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr;
+    gap: 1.4rem;
+    margin-bottom: 2rem;
+  }
+
+  .footer-logo {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .footer-title {
+    font-size: 1.08rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .footer-text {
+    margin-bottom: 1.2rem;
+  }
+
+  .contact-list li {
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .map-container {
+    height: 180px;
+  }
+
+  .footer-bottom {
+    padding-top: 1.2rem;
+    font-size: 0.78rem;
+  }
+
+  .back-to-top {
+    width: 44px;
+    height: 44px;
+    bottom: 16px;
+    right: 16px;
   }
 }

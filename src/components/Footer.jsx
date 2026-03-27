@@ -14,7 +14,7 @@ const Footer = () => {
           
           {/* Column 1: Clinic Info */}
           <div className="footer-col fade-in">
-            <h3 className="footer-logo">🦷 DENTAL 362</h3>
+            <h3 className="footer-logo">🦷 Demo 365</h3>
             <p className="footer-text">
               Providing world-class and advanced dental care for you and your family. Your smile is our top priority.
             </p>
@@ -44,11 +44,11 @@ const Footer = () => {
             <ul className="contact-list">
               <li>
                 <MapPin size={20} className="contact-icon" />
-                <span>123 Brooklyn, New York, 114115, US</span>
+                <span>Shop 65, Jagatpura, Jaipur, Rajasthan 302017 </span>
               </li>
               <li>
                 <Phone size={20} className="contact-icon" />
-                <span>1 (990) 855-777</span>
+                <span>+91 89554877**</span>
               </li>
               <li>
                 <Mail size={20} className="contact-icon" />
@@ -63,7 +63,7 @@ const Footer = () => {
             <div className="map-container">
               <iframe
                 title="Location Map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sbd!4v1614144456578!5m2!1sen!2sbd"
+                src="https://www.google.com/maps?q=Jagatpura%2C+Jaipur%2C+Rajasthan&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
@@ -76,7 +76,7 @@ const Footer = () => {
         </div>
 
         <div className="footer-bottom text-center">
-          <p>&copy; {new Date().getFullYear()} DENTAL 362. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Demo 365. All Rights Reserved.</p>
         </div>
       </div>
 
