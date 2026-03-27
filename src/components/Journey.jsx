@@ -44,9 +44,18 @@ const Journey = () => {
             </div>
             {/* The small floating thumbnails shown in target img could go here */}
             <div className="floating-thumbnails">
-               <img src="/consultation.png" className="thumb thumb-1" alt="" />
-               <img src="/consultation.png" className="thumb thumb-2" alt="" />
-               <img src="/consultation.png" className="thumb thumb-3" alt="" />
+              <div className="thumb-item">
+                <span className="thumb-index">1</span>
+                <img src="/consultation.png" className="thumb thumb-1" alt="Step 1" />
+              </div>
+              <div className="thumb-item">
+                <span className="thumb-index">2</span>
+                <img src="/consultation.png" className="thumb thumb-2" alt="Step 2" />
+              </div>
+              <div className="thumb-item">
+                <span className="thumb-index">3</span>
+                <img src="/consultation.png" className="thumb thumb-3" alt="Step 3" />
+              </div>
             </div>
           </div>
         </div>

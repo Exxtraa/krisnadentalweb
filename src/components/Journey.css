@@ -103,6 +103,26 @@
   gap: 15px;
 }
 
+.thumb-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.thumb-index {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+}
+
 .thumb {
   width: 80px;
   height: 80px;
@@ -147,6 +167,10 @@
 }
 
 @media (max-width: 768px) {
+  .journey-section {
+    overflow-x: hidden;
+  }
+
   .journey-item {
     padding: 1.1rem 0;
   }
@@ -179,10 +203,16 @@
   .floating-thumbnails {
     position: static;
     transform: none;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
+    align-items: flex-start;
     margin-top: 0.9rem;
-    gap: 10px;
+    gap: 8px;
+  }
+
+  .thumb-item {
+    width: 100%;
+    justify-content: center;
   }
 
   .thumb {

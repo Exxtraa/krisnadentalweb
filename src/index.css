@@ -17,6 +17,13 @@
   box-sizing: border-box;
 }
 
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+}
+
 body {
   font-family: 'Inter', sans-serif;
   color: var(--text-dark);
@@ -140,6 +147,12 @@ button {
 }
 
 @media (max-width: 480px) {
+  html,
+  body,
+  #root {
+    overflow-x: hidden;
+  }
+
   body {
     line-height: 1.5;
   }

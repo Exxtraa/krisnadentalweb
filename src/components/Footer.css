@@ -4,6 +4,8 @@
   padding: 5rem 0 2rem 0;
   position: relative;
   font-size: 0.95rem;
+  width: 100%;
+  overflow-x: hidden;
 }
 
 .footer-grid {

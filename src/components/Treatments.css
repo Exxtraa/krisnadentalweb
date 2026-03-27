@@ -238,6 +238,12 @@
     margin-right: 0;
   }
 
+  .treatments-masonry .col-offset-top,
+  .treatments-masonry .col-offset-bottom {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
   .masonry-col {
     width: calc(50% - 0.5rem);
     min-width: 220px;
@@ -281,32 +287,33 @@
   }
 
   .treatment-card {
-    min-height: 240px;
-    padding: 0.95rem 0.9rem 0.9rem;
+    min-height: 252px;
+    padding: 1rem 0.95rem;
   }
 
   .treatment-title {
-    font-size: 1rem;
+    font-size: 1.1rem;
+    margin-bottom: 0.45rem;
   }
 
   .treatment-desc {
-    font-size: 0.68rem;
-    line-height: 1.28;
-    margin-bottom: 0.5rem;
+    font-size: 0.78rem;
+    line-height: 1.35;
+    margin-bottom: 0.7rem;
   }
 
   .read-more-pill {
-    font-size: 0.58rem;
-    padding: 0.28rem 0.9rem;
+    font-size: 0.65rem;
+    padding: 0.34rem 1rem;
   }
 }
 
 @media (max-width: 420px) {
   .treatment-card {
-    min-height: 220px;
+    min-height: 242px;
   }
 
   .treatment-desc {
-    font-size: 0.64rem;
+    font-size: 0.74rem;
   }
 }
