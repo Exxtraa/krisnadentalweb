@@ -9,6 +9,7 @@ const journeySteps = [
 ];
 
 const Journey = () => {
+  const base = import.meta.env.BASE_URL;
   const [activeStep, setActiveStep] = useState('01');
 
   return (
@@ -40,21 +41,21 @@ const Journey = () => {
 
           <div className="journey-image fade-in">
             <div className="image-circle-wrapper">
-              <img src="/11.jpg" alt="Doctor Consultation" className="circle-img" />
+              <img src={`${base}11.jpg`} alt="Doctor Consultation" className="circle-img" />
             </div>
             {/* The small floating thumbnails shown in target img could go here */}
             <div className="floating-thumbnails">
               <div className="thumb-item">
                 <span className="thumb-index">1</span>
-                <img src="/consultation.png" className="thumb thumb-1" alt="Step 1" />
+                <img src={`${base}consultation.png`} className="thumb thumb-1" alt="Step 1" />
               </div>
               <div className="thumb-item">
                 <span className="thumb-index">2</span>
-                <img src="/consultation.png" className="thumb thumb-2" alt="Step 2" />
+                <img src={`${base}consultation.png`} className="thumb thumb-2" alt="Step 2" />
               </div>
               <div className="thumb-item">
                 <span className="thumb-index">3</span>
-                <img src="/consultation.png" className="thumb thumb-3" alt="Step 3" />
+                <img src={`${base}consultation.png`} className="thumb thumb-3" alt="Step 3" />
               </div>
             </div>
           </div>

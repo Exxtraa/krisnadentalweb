@@ -3,6 +3,8 @@ import { Play } from 'lucide-react';
 import './Services.css';
 
 const Services = () => {
+  const base = import.meta.env.BASE_URL;
+
   return (
     <section className="services-section">
       <div className="container">
@@ -22,16 +24,16 @@ const Services = () => {
         <div className="shape-grid fade-in">
           <div className="shape-item shape-circle">
             {/* Using hero as placeholder */}
-            <img src="/4.jpg" alt="Care" />
+            <img src={`${base}4.jpg`} alt="Care" />
           </div>
           <div className="shape-item shape-arch-bottom">
-            <img src="/6.jpg" alt="Patient" />
+            <img src={`${base}6.jpg`} alt="Patient" />
           </div>
           <div className="shape-item shape-square-rounded">
-            <img src="/unnamed2.jpg" alt="Implant" />
+            <img src={`${base}unnamed2.jpg`} alt="Implant" />
           </div>
           <div className="shape-item shape-arch-top overlay-item">
-            <img src="/unnamed3.jpg" alt="Vision" />
+            <img src={`${base}unnamed3.jpg`} alt="Vision" />
             
           </div>
         </div>
@@ -48,7 +50,7 @@ const Services = () => {
 
           <div className="spec-content">
             <div className="spec-main-image-wrapper">
-              <img src="/5.jpg" alt="Specialized Treatment" className="spec-main-img shape-arch-custom" />
+              <img src={`${base}5.jpg`} alt="Specialized Treatment" className="spec-main-img shape-arch-custom" />
             </div>
             
             <div className="spec-list-grid">

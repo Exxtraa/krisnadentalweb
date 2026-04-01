@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowLeftRight } from 'lucide-react';
 import './Results.css';
 
 const Results = () => {
+  const base = import.meta.env.BASE_URL;
   const [sliderPosition, setSliderPosition] = useState(50);
 
   const handleSliderChange = (e) => {
@@ -24,10 +26,10 @@ const Results = () => {
               className="comparison-before" 
               style={{ width: `${sliderPosition}%` }}
             >
-              <img src="/Gemini_Generated_Image_2sr6y12sr6y12sr6.png" alt="Teeth Before" className="comparison-img before-img" />
+              <img src={`${base}Gemini_Generated_Image_2sr6y12sr6y12sr6.png`} alt="Teeth Before" className="comparison-img before-img" />
             </div>
             <div className="comparison-after">
-              <img src="/teeth.png" alt="Teeth After" className="comparison-img after-img" />
+              <img src={`${base}teeth.png`} alt="Teeth After" className="comparison-img after-img" />
             </div>
 
             <input 
@@ -68,7 +70,7 @@ const Results = () => {
           </div>
         </div>
         <div className="text-center button-container">
-          <a href="#book-now" className="btn-outline white-btn">Book Appointment</a>
+          <Link to={{ pathname: '/', hash: '#book-now' }} className="btn-outline white-btn">Book Appointment</Link>
         </div>
       </div>
     </section>
