@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowLeftRight } from 'lucide-react';
 import './Results.css';
 
@@ -68,7 +69,7 @@ const Results = () => {
           </div>
         </div>
         <div className="text-center button-container">
-          <a href="#book-now" className="btn-outline white-btn">Book Appointment</a>
+          <Link to={{ pathname: '/', hash: '#book-now' }} className="btn-outline white-btn">Book Appointment</Link>
         </div>
       </div>
     </section>
