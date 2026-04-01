@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, Globe, Navigation, Camera, MessageCircle, ArrowUp } from 'lucide-react';
 import './Footer.css';
 
@@ -15,7 +14,7 @@ const Footer = () => {
           
           {/* Column 1: Clinic Info */}
           <div className="footer-col fade-in">
-            <h3 className="footer-logo">🦷 Krishna Dental & Medical hub</h3>
+            <h3 className="footer-logo">🦷 Demo 365</h3>
             <p className="footer-text">
               Providing world-class and advanced dental care for you and your family. Your smile is our top priority.
             </p>
@@ -31,11 +30,11 @@ const Footer = () => {
           <div className="footer-col fade-in">
             <h4 className="footer-title">Quick Links</h4>
             <ul className="footer-links">
-              <li><Link to={{ pathname: '/', hash: '#home' }}>Home</Link></li>
-              <li><Link to={{ pathname: '/', hash: '#services' }}>About Us</Link></li>
-              <li><Link to={{ pathname: '/', hash: '#doctors' }}>Our Dentists</Link></li>
-              <li><Link to={{ pathname: '/', hash: '#results' }}>Before & After</Link></li>
-              <li><Link to="/medical">Medical Facilities</Link></li>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">About Us</a></li>
+              <li><a href="#doctors">Our Dentists</a></li>
+              <li><a href="#results">Before & After</a></li>
+              <li><a href="#pages">Pricing & Plans</a></li>
             </ul>
           </div>
 
@@ -45,11 +44,11 @@ const Footer = () => {
             <ul className="contact-list">
               <li>
                 <MapPin size={20} className="contact-icon" />
-                <span>Shiksha vihar, A-9, Ram Nagariya Rd, near SKIT, Jagatpura, Jaipur, Rajasthan 302017</span>
+                <span>Shop 65, Jagatpura, Jaipur, Rajasthan 302017 </span>
               </li>
               <li>
                 <Phone size={20} className="contact-icon" />
-                <span>+91 8384016898</span>
+                <span>+91 89554877**</span>
               </li>
               <li>
                 <Mail size={20} className="contact-icon" />
@@ -77,7 +76,7 @@ const Footer = () => {
         </div>
 
         <div className="footer-bottom text-center">
-          <p>&copy; {new Date().getFullYear()} Krishna Dental & Medical hub. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Demo 365. All Rights Reserved.</p>
         </div>
       </div>
 

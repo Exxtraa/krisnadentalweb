@@ -73,11 +73,6 @@
   color: var(--secondary);
 }
 
-.nav-links a.active-link {
-  color: var(--secondary);
-  font-weight: 700;
-}
-
 .nav-btn {
   background: white;
   color: #000;
@@ -105,19 +100,7 @@
   box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 
-.header.medical-mode {
-  background: white;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
-}
-
 .header.scrolled .top-bar {
-  height: 0;
-  padding: 0;
-  opacity: 0;
-  overflow: hidden;
-}
-
-.header.medical-mode .top-bar {
   height: 0;
   padding: 0;
   opacity: 0;
@@ -128,31 +111,11 @@
   padding: 1rem 0;
 }
 
-.header.medical-mode .main-nav {
-  padding: 1rem 0;
-}
-
 .header.scrolled .nav-links a {
   color: var(--text-dark);
 }
 
-.header.medical-mode .nav-links a {
-  color: var(--text-dark);
-}
-
 .header.scrolled .nav-links a:hover {
-  color: var(--primary);
-}
-
-.header.medical-mode .nav-links a:hover {
-  color: var(--primary);
-}
-
-.header.scrolled .nav-links a.active-link {
-  color: var(--primary);
-}
-
-.header.medical-mode .nav-links a.active-link {
   color: var(--primary);
 }
 
@@ -161,16 +124,7 @@
   color: white;
 }
 
-.header.medical-mode .nav-btn {
-  background: var(--primary);
-  color: white;
-}
-
 .header.scrolled .mobile-toggle {
-  color: var(--text-dark);
-}
-
-.header.medical-mode .mobile-toggle {
   color: var(--text-dark);
 }
 
@@ -210,7 +164,7 @@
     visibility: visible;
   }
 
-  .nav-links a, .header.scrolled .nav-links a, .header.medical-mode .nav-links a {
+  .nav-links a, .header.scrolled .nav-links a {
     color: var(--text-dark);
   }
 
