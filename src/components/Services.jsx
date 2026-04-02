@@ -24,16 +24,16 @@ const Services = () => {
         <div className="shape-grid fade-in">
           <div className="shape-item shape-circle">
             {/* Using hero as placeholder */}
-            <img src={`${base}4.jpg`} alt="Care" />
+            <img src="https://images.pexels.com/photos/6502014/pexels-photo-6502014.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Care" />
           </div>
           <div className="shape-item shape-arch-bottom">
-            <img src={`${base}6.jpg`} alt="Patient" />
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Patient" />
           </div>
           <div className="shape-item shape-square-rounded">
-            <img src={`${base}unnamed2.jpg`} alt="Implant" />
+            <img src="https://images.unsplash.com/photo-1667133295315-820bb6481730?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Implant" />
           </div>
           <div className="shape-item shape-arch-top overlay-item">
-            <img src={`${base}unnamed3.jpg`} alt="Vision" />
+            <img src="https://images.pexels.com/photos/6520110/pexels-photo-6520110.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Vision" />
             
           </div>
         </div>
@@ -50,7 +50,7 @@ const Services = () => {
 
           <div className="spec-content">
             <div className="spec-main-image-wrapper">
-              <img src={`${base}5.jpg`} alt="Specialized Treatment" className="spec-main-img shape-arch-custom" />
+              <img src="https://images.unsplash.com/photo-1631051103633-24959376b92d?q=80&w=465&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Specialized Treatment" className="spec-main-img shape-arch-custom" />
             </div>
             
             <div className="spec-list-grid">

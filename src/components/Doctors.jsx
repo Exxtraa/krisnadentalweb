@@ -17,13 +17,13 @@ const Doctors = () => {
         <div className="doctors-grid">
           <article className="doctor-card fade-in">
             <div className="doctor-image-wrap">
-              <img src={`${base}unnamed1.jpg`} alt="Lead dentist in clinic" className="doctor-image" />
+              <img src={`${base}mam.jpg`} alt="Lead dentist in clinic" className="doctor-image" />
             </div>
             <div className="doctor-content">
-              <h3 className="doctor-name">Dr. Rashmika sen</h3>
+              <h3 className="doctor-name">Dr. Neha Mehta</h3>
               <p className="doctor-role">Cosmetic and Restorative Dentistry</p>
               <p className="doctor-description">
-                Dr. Rashmika focuses on smile design, fillings, crowns, and full-mouth restoration plans. Every treatment is
+                Dr. Neha focuses on smile design, fillings, crowns, and full-mouth restoration plans. Every treatment is
                 tailored for comfort, precision, and long-term oral health.
               </p>
             </div>
@@ -31,13 +31,13 @@ const Doctors = () => {
 
           <article className="doctor-card fade-in">
             <div className="doctor-image-wrap">
-              <img src={`${base}unnamed2.jpg`} alt="Dentist consulting with patient" className="doctor-image" />
+              <img src={`${base}sir.jpg`} alt="Dentist" className="doctor-image" />
             </div>
             <div className="doctor-content">
-              <h3 className="doctor-name">Dr. Rashmika mandana</h3>
+              <h3 className="doctor-name">Dr. Amit Mehta</h3>
               <p className="doctor-role">Preventive and Family Dentistry</p>
               <p className="doctor-description">
-                Dr. Rashmika provides preventive care, routine checkups, and family-focused treatment planning, helping patients
+                Dr. Amit provides preventive care, routine checkups, and family-focused treatment planning, helping patients
                 of all ages maintain healthy teeth and confident smiles.
               </p>
             </div>

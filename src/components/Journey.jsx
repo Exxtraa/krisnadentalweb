@@ -41,21 +41,21 @@ const Journey = () => {
 
           <div className="journey-image fade-in">
             <div className="image-circle-wrapper">
-              <img src={`${base}11.jpg`} alt="Doctor Consultation" className="circle-img" />
+              <img src="logo1.jpg" alt="Doctor Consultation" className="circle-img" />
             </div>
             {/* The small floating thumbnails shown in target img could go here */}
             <div className="floating-thumbnails">
               <div className="thumb-item">
                 <span className="thumb-index">1</span>
-                <img src={`${base}consultation.png`} className="thumb thumb-1" alt="Step 1" />
+                <img src="https://images.pexels.com/photos/3845738/pexels-photo-3845738.jpeg?auto=compress&cs=tinysrgb&w=400" className="thumb thumb-1" alt="Step 1" />
               </div>
               <div className="thumb-item">
                 <span className="thumb-index">2</span>
-                <img src={`${base}consultation.png`} className="thumb thumb-2" alt="Step 2" />
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" className="thumb thumb-2" alt="Step 2" />
               </div>
               <div className="thumb-item">
                 <span className="thumb-index">3</span>
-                <img src={`${base}consultation.png`} className="thumb thumb-3" alt="Step 3" />
+                <img src="https://images.pexels.com/photos/6812561/pexels-photo-6812561.jpeg?auto=compress&cs=tinysrgb&w=400" className="thumb thumb-3" alt="Step 3" />
               </div>
             </div>
           </div>
