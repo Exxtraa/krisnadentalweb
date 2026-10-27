@@ -1,13 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Globe, Navigation, Camera, MessageCircle, ArrowUp } from 'lucide-react';
+import { MapPin, Phone, Globe, Navigation, Camera, MessageCircle } from 'lucide-react';
 import './Footer.css';
 
 const Footer = () => {
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
   return (
     <footer className="footer-section">
       <div className="container">
@@ -17,7 +13,7 @@ const Footer = () => {
           <div className="footer-col fade-in">
             <h3 className="footer-logo">🦷 Krishna Dental & Medical hub</h3>
             <p className="footer-text">
-              Providing world-class and advanced dental care for you and your family. Your smile is our top priority.
+              Dental, medical and homecare services in Jagatpura, Jaipur.
             </p>
             <div className="social-links">
               <span className="social-icon"><Globe size={18} /></span>
@@ -40,7 +36,7 @@ const Footer = () => {
           </div>
 
           {/* Column 3: Contact Details */}
-          <div className="footer-col fade-in">
+          <div id="contact" className="footer-col fade-in">
             <h4 className="footer-title">Contact Us</h4>
             <ul className="contact-list">
               <li>
@@ -50,10 +46,6 @@ const Footer = () => {
               <li>
                 <Phone size={20} className="contact-icon" />
                 <span>+91 8384016898</span>
-              </li>
-              <li>
-                <Mail size={20} className="contact-icon" />
-                <span>contact@dental362.com</span>
               </li>
             </ul>
           </div>
@@ -82,9 +74,15 @@ const Footer = () => {
         </div>
       </div>
 
-      <button onClick={scrollToTop} className="back-to-top visible" aria-label="Back to Top">
-        <ArrowUp size={24} />
-      </button>
+      <a
+        href="https://wa.me/918384016898?text=Hello%2C%20I%20have%20a%20dental%20enquiry.%20Could%20you%20please%20share%20information%20about%20your%20dental%20services%3F"
+        className="whatsapp-float"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Send a dental enquiry on WhatsApp"
+      >
+        <MessageCircle size={24} />
+      </a>
 
     </footer>
   );

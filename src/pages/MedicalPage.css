@@ -1,26 +1,20 @@
 .medical-page {
-  --m-bg: #ffffff;
-  --m-surface: #ffffff;
-  --m-surface-alt: #f8fafc;
   --m-border: #e1e8ef;
   --m-text: #1f2c3a;
   --m-text-muted: #5f7084;
   --m-primary: var(--primary);
-  --m-primary-dark: var(--primary-dark);
   --m-highlight: #eaf2fb;
   --m-shadow-sm: 0 4px 16px rgba(4, 44, 65, 0.08);
-  --m-shadow-md: 0 14px 34px rgba(4, 44, 65, 0.14);
-  --m-shadow-lg: 0 22px 60px rgba(4, 44, 65, 0.18);
+  --m-shadow-lg: 0 22px 60px rgba(4, 44, 65, 0.14);
   font-family: 'Inter', sans-serif;
   color: var(--m-text);
-  background: var(--m-bg);
+  background: #fff;
   overflow: hidden;
 }
 
 .medical-page h1,
 .medical-page h2,
 .medical-page h3,
-.medical-page h4,
 .medical-page p,
 .medical-page span,
 .medical-page a {
@@ -32,243 +26,175 @@
 }
 
 .medical-hero {
-  padding-top: 188px;
-  position: relative;
-  background: linear-gradient(180deg, #ffffff 0%, #ffffff 72%, #f8fafc 100%);
+  padding-top: 188px !important;
+  background: linear-gradient(180deg, #fff 0%, #fff 72%, #f8fafc 100%);
 }
 
-.medical-hero-grid {
+.medical-hero-grid,
+.medical-consultation-grid {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
   gap: clamp(1.5rem, 3.4vw, 3rem);
   align-items: center;
 }
 
-.medical-hero-kicker {
+.medical-hero-kicker,
+.medical-section-tag {
   display: inline-flex;
-  font-size: 0.76rem;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  font-weight: 700;
   color: var(--m-primary);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.medical-hero-kicker {
   padding: 0.3rem 0.8rem;
+  margin-bottom: 1rem;
   border-radius: 999px;
   background: var(--m-highlight);
-  margin-bottom: 1rem;
 }
 
 .medical-hero h1 {
-  color: var(--m-text);
-  font-size: clamp(2rem, 4vw, 4rem);
   margin-bottom: 0.9rem;
+  color: var(--m-text);
+  font-size: clamp(2rem, 4vw, 3.8rem);
   line-height: 1.08;
 }
 
-.medical-hero-lead {
+.medical-hero-lead,
+.medical-section-desc {
+  max-width: 58ch;
   color: var(--m-text-muted);
-  max-width: 56ch;
 }
 
-.medical-hero-actions {
-  margin-top: 1.3rem;
+.medical-hero-actions,
+.medical-consultation-actions,
+.medical-homecare-actions {
   display: flex;
-  gap: 0.75rem;
   flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.4rem;
 }
 
-.medical-hero-actions .btn-outline {
+.medical-hero-actions .btn-primary,
+.medical-hero-actions .btn-outline,
+.medical-consultation-actions .btn-primary,
+.medical-consultation-actions .btn-outline,
+.medical-homecare-actions .btn-primary,
+.medical-homecare-actions .btn-outline {
+  width: auto;
+  text-align: center;
+}
+
+.medical-hero-actions .btn-outline,
+.medical-consultation-actions .btn-outline,
+.medical-homecare-actions .btn-outline {
   border-color: var(--m-primary);
   color: var(--m-primary);
 }
 
-.medical-hero-actions .btn-outline:hover {
+.medical-hero-actions .btn-outline:hover,
+.medical-consultation-actions .btn-outline:hover,
+.medical-homecare-actions .btn-outline:hover {
   background: var(--m-primary);
   color: #fff;
 }
 
-.medical-hero-stats {
-  margin-top: 1.5rem;
-  display: flex;
-  gap: clamp(1rem, 2.3vw, 2.5rem);
+.medical-hero-image-wrap,
+.medical-consultation-image-wrap {
+  min-width: 0;
 }
 
-.medical-hero-stats strong {
+.medical-hero-image,
+.medical-consultation-image {
   display: block;
-  color: var(--m-primary-dark);
-  font-size: clamp(1.4rem, 2.7vw, 2.3rem);
-}
-
-.medical-hero-stats span {
-  color: var(--m-text-muted);
-  font-size: 0.88rem;
-}
-
-.medical-hero-image-wrap {
-  position: relative;
-}
-
-.medical-hero-image {
   width: 100%;
-  height: clamp(280px, 42vw, 480px);
+  height: clamp(300px, 42vw, 480px);
   object-fit: cover;
   border-radius: 1.2rem;
   box-shadow: var(--m-shadow-lg);
 }
 
-.medical-hero-badge {
-  position: absolute;
-  left: -24px;
-  bottom: 22px;
-  padding: 0.8rem;
-  background: var(--m-surface);
-  border: 1px solid var(--m-border);
-  border-radius: 0.8rem;
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-  box-shadow: var(--m-shadow-md);
+.medical-hero-image {
+  object-position: center;
 }
 
-.status-dot {
-  width: 11px;
-  height: 11px;
-  border-radius: 999px;
-  background: #22c55e;
-  box-shadow: 0 0 0 8px rgba(34, 197, 94, 0.18);
-}
-
-.medical-hero-badge strong {
-  display: block;
-  font-size: 0.92rem;
-  color: var(--m-text);
-}
-
-.medical-hero-badge p {
-  font-size: 0.78rem;
-  color: var(--m-text-muted);
+.medical-consultation {
+  background: #f8fafc;
 }
 
 .medical-section-tag {
-  font-size: 0.76rem;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: var(--m-primary);
-  font-weight: 700;
   margin-bottom: 0.7rem;
 }
 
 .medical-section-title {
-  font-size: clamp(1.8rem, 3.2vw, 3rem);
-  line-height: 1.14;
   margin-bottom: 0.85rem;
   color: var(--m-text);
+  font-size: clamp(1.8rem, 3.2vw, 3rem);
+  line-height: 1.14;
 }
 
-.medical-section-desc {
-  color: var(--m-text-muted);
-  margin-bottom: 1.5rem;
-  max-width: 58ch;
+.medical-doctor-name {
+  margin-bottom: 0.2rem;
+  color: var(--m-text);
+  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
 }
 
-.medical-home-service,
-.medical-facilities,
-.medical-departments,
-.medical-gallery,
-.medical-why-us,
-.medical-testimonials {
-  background: #ffffff;
+.medical-doctor-role {
+  margin-bottom: 0.75rem;
+  color: var(--m-primary);
+  font-weight: 600;
 }
 
-.medical-home-grid {
+.medical-consultation-image {
+  object-position: center 18%;
+}
+
+.medical-hours {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2rem;
-  align-items: center;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 1.5rem;
 }
 
-.medical-home-image {
-  width: 100%;
-  height: 420px;
-  object-fit: cover;
-  border-radius: 1.2rem;
-  box-shadow: var(--m-shadow-lg);
-}
-
-.medical-steps {
+.medical-hours-card {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
-}
-
-.medical-step-card {
-  background: var(--m-surface);
+  gap: 0.25rem;
+  padding: 0.9rem 1rem;
+  background: #fff;
   border: 1px solid var(--m-border);
-  border-radius: 0.9rem;
-  padding: 0.85rem;
-  display: flex;
-  gap: 0.75rem;
+  border-radius: 0.8rem;
   box-shadow: var(--m-shadow-sm);
 }
 
-.medical-step-card span {
-  flex-shrink: 0;
-  width: 32px;
-  height: 32px;
-  border-radius: 999px;
-  background: var(--m-primary);
-  color: #fff;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-}
-
-.medical-step-card h3 {
-  font-size: 1.06rem;
-  margin-bottom: 0.2rem;
-}
-
-.medical-step-card p {
+.medical-hours-card span {
   color: var(--m-text-muted);
-  font-size: 0.93rem;
+  font-size: 0.82rem;
 }
 
-.medical-facility-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
-  gap: 0.95rem;
+.medical-hours-card strong {
+  color: var(--m-text);
+  font-size: 0.9rem;
+}
+
+.medical-home-service {
+  background: #fff;
 }
 
 .medical-facility-card {
-  background: var(--m-surface);
+  padding: 1.1rem;
+  background: #fff;
   border: 1px solid var(--m-border);
   border-radius: 1rem;
-  padding: 1rem;
   box-shadow: var(--m-shadow-sm);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.medical-facility-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--m-shadow-md);
-}
-
-.medical-facility-icon {
-  width: 42px;
-  height: 42px;
-  border-radius: 0.7rem;
-  background: var(--m-highlight);
-  color: var(--m-primary);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 0.7rem;
 }
 
 .medical-facility-card h3 {
-  font-size: 1.18rem;
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.35rem;
   color: var(--m-text);
+  font-size: 1.05rem;
 }
 
 .medical-facility-card p {
@@ -276,180 +202,122 @@
   font-size: 0.93rem;
 }
 
-.medical-dept-layout {
-  display: grid;
-  grid-template-columns: 1.05fr 1fr;
-  gap: 1.8rem;
-  align-items: center;
-}
-
-.medical-pill-wrap {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-}
-
-.medical-pill {
-  border: 1px solid var(--m-border);
-  border-radius: 999px;
-  padding: 0.43rem 0.8rem;
-  color: var(--m-text);
-  background: var(--m-surface);
-  font-size: 0.88rem;
-}
-
-.medical-dept-image {
-  width: 100%;
-  border-radius: 1.2rem;
-  height: 370px;
-  object-fit: cover;
-  box-shadow: var(--m-shadow-lg);
+.medical-gallery {
+  background: #fff;
 }
 
 .medical-gallery-grid {
-  margin-top: 0.6rem;
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  grid-template-rows: 210px 210px;
-  gap: 0.6rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.4rem;
 }
 
 .medical-gallery-item {
-  border-radius: 0.8rem;
+  min-width: 0;
+  margin: 0;
   overflow: hidden;
-}
-
-.medical-gallery-item:first-child {
-  grid-row: 1 / 3;
+  background: #fff;
+  border: 1px solid var(--m-border);
+  border-radius: 1rem;
+  box-shadow: var(--m-shadow-sm);
 }
 
 .medical-gallery-item img {
+  display: block;
   width: 100%;
-  height: 100%;
+  height: 260px;
   object-fit: cover;
-  transition: transform 0.35s ease;
+  transition: transform 0.3s ease;
 }
 
 .medical-gallery-item:hover img {
-  transform: scale(1.05);
+  transform: scale(1.04);
 }
 
-.medical-why-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 0.9rem;
-}
-
-.medical-why-card {
-  border: 1px solid var(--m-border);
-  border-radius: 1rem;
-  background: var(--m-surface);
+.medical-gallery-item figcaption {
+  padding: 0.75rem 1rem;
   color: var(--m-text);
-  padding: 1rem;
-  box-shadow: var(--m-shadow-sm);
+  font-size: 0.9rem;
+  font-weight: 600;
 }
 
-.medical-why-card h3 {
-  margin: 0.7rem 0 0.3rem;
-}
-
-.medical-why-card p {
-  color: var(--m-text-muted);
-}
-
-.medical-testimonial-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.9rem;
-}
-
-.medical-testimonial-card {
-  border: 1px solid var(--m-border);
-  border-radius: 1rem;
-  background: var(--m-surface);
-  box-shadow: var(--m-shadow-sm);
-  padding: 1rem;
-}
-
-.medical-stars {
-  color: #f59e0b;
+.medical-homecare-preview {
   display: flex;
-  gap: 2px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.medical-homecare-preview .medical-section-title {
+  margin-bottom: 0.5rem;
+}
+
+.medical-homecare-preview .medical-section-desc {
+  margin-bottom: 0;
+}
+
+.medical-homecare-call {
+  flex: 0 0 auto;
+  width: auto;
+  text-align: center;
+}
+
+.medical-reviews {
+  background: #f8fafc;
+}
+
+.medical-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.4rem;
+}
+
+.medical-review-card {
+  padding: 1.2rem;
+  background: #fff;
+  border: 1px dashed var(--m-border);
+  border-radius: 1rem;
+  box-shadow: var(--m-shadow-sm);
+}
+
+.medical-review-label {
+  display: inline-block;
   margin-bottom: 0.6rem;
-}
-
-.medical-testimonial-card p {
-  color: var(--m-text-muted);
-  font-style: italic;
-  margin-bottom: 0.8rem;
-}
-
-.medical-author {
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
-}
-
-.medical-author span {
-  width: 34px;
-  height: 34px;
-  border-radius: 999px;
-  background: var(--m-highlight);
   color: var(--m-primary);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  font-size: 0.75rem;
   font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
-.medical-author strong {
-  display: block;
-  color: var(--m-text);
+.medical-review-card p {
+  color: var(--m-text-muted);
   font-size: 0.95rem;
 }
 
-.medical-author small {
-  color: var(--m-text-muted);
+.medical-facilities {
+  background: #f8fafc;
 }
 
-.medical-cta {
-  padding-top: 0;
+.medical-facility-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
 }
 
-.medical-cta-box {
-  text-align: center;
-  border-radius: 1.25rem;
-  border: 1px solid var(--m-border);
-  background: #ffffff;
-  padding: clamp(1.6rem, 3.7vw, 3.3rem);
-  box-shadow: var(--m-shadow-lg);
-}
-
-.medical-cta-box h2,
-.medical-cta-box p {
-  color: var(--m-text);
-}
-
-.medical-cta-box p {
-  margin: 0.8rem auto 1.4rem;
-  max-width: 56ch;
-}
-
-.medical-cta-actions {
-  display: flex;
+.medical-service-number {
+  display: inline-flex;
+  align-items: center;
   justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.7rem;
-}
-
-.medical-cta-actions .btn-outline {
-  border-color: var(--m-primary);
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-bottom: 0.7rem;
+  border-radius: 0.7rem;
+  background: var(--m-highlight);
   color: var(--m-primary);
-}
-
-.medical-cta-actions .btn-outline:hover {
-  background: var(--m-primary);
-  color: #fff;
+  font-weight: 700;
 }
 
 .anim-fade-up {
@@ -465,8 +333,7 @@
 
 @media (max-width: 992px) {
   .medical-hero-grid,
-  .medical-home-grid,
-  .medical-dept-layout {
+  .medical-consultation-grid {
     grid-template-columns: 1fr;
   }
 
@@ -474,13 +341,13 @@
     order: -1;
   }
 
-  .medical-hero-badge {
-    left: 12px;
-    bottom: 12px;
+  .medical-hero-image,
+  .medical-consultation-image {
+    height: min(58vw, 420px);
   }
 
-  .medical-testimonial-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .medical-gallery-item img {
+    height: 220px;
   }
 }
 
@@ -490,29 +357,59 @@
   }
 
   .medical-hero {
-    padding-top: 132px;
+    padding-top: 132px !important;
   }
 
-  .medical-hero-image {
+  .medical-hero-image,
+  .medical-consultation-image {
     height: 310px;
   }
 
-  .medical-hero-stats {
-    flex-wrap: wrap;
-    gap: 0.8rem;
-  }
-
-  .medical-gallery-grid {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 170px 170px 170px;
-  }
-
-  .medical-gallery-item:first-child {
-    grid-column: 1 / 3;
-    grid-row: 1 / 2;
-  }
-
-  .medical-testimonial-grid {
+  .medical-hours {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .medical-facility-grid,
+  .medical-gallery-grid,
+  .medical-reviews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medical-homecare-preview {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .medical-gallery-item img {
+    height: 240px;
+  }
+
+  .medical-hero-actions,
+  .medical-consultation-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .medical-hero-actions .btn-primary,
+  .medical-hero-actions .btn-outline,
+  .medical-consultation-actions .btn-primary,
+  .medical-consultation-actions .btn-outline {
+    padding: 0.75rem 0.7rem;
+    font-size: 0.9rem;
+  }
+
+  .medical-homecare-call {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-fade-up {
+    opacity: 1;
+    transform: none;
+    transition: none;
   }
 }

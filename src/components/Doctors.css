@@ -22,15 +22,16 @@
 
 .doctors-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.4rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
 }
 
 .doctor-card {
+  min-width: 0;
   background: #fff;
-  border-radius: 16px;
+  border-radius: 14px;
   border: 1px solid rgba(0, 119, 182, 0.12);
-  box-shadow: 0 10px 30px rgba(12, 41, 71, 0.08);
+  box-shadow: 0 8px 24px rgba(12, 41, 71, 0.08);
   overflow: hidden;
   transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
@@ -47,7 +48,7 @@
 .doctor-image {
   display: block;
   width: 100%;
-  height: 400px;
+  height: 230px;
   object-fit: cover;
   object-position: center 15%;
   transform: scale(1.01);
@@ -59,25 +60,21 @@
 }
 
 .doctor-content {
-  padding: 1.4rem 1.3rem 1.5rem;
+  padding: 0.9rem 0.85rem 1rem;
 }
 
 .doctor-name {
   color: #132d4b;
-  font-size: 1.25rem;
-  margin-bottom: 0.25rem;
+  font-size: 1.05rem;
+  margin-bottom: 0.35rem;
 }
 
 .doctor-role {
   color: #0077b6;
-  font-size: 0.92rem;
+  font-size: 0.82rem;
   font-weight: 600;
-  margin-bottom: 0.7rem;
-}
-
-.doctor-description {
-  color: #56687b;
-  font-size: 0.94rem;
+  line-height: 1.45;
+  min-height: 2.9rem;
 }
 
 @media (max-width: 900px) {
@@ -90,12 +87,12 @@
   }
 
   .doctors-grid {
-    grid-template-columns: 1fr;
-    gap: 1.1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
   }
 
   .doctor-image {
-    height: 350px;
+    height: 260px;
   }
 }
 
@@ -118,24 +115,19 @@
   }
 
   .doctor-image {
-    height: 300px;
+    height: 190px;
   }
 
   .doctor-content {
-    padding: 1rem 0.95rem 1.1rem;
+    padding: 0.8rem 0.7rem 0.9rem;
   }
 
   .doctor-name {
-    font-size: 1.08rem;
+    font-size: 0.98rem;
   }
 
   .doctor-role {
-    font-size: 0.84rem;
-    margin-bottom: 0.5rem;
-  }
-
-  .doctor-description {
-    font-size: 0.86rem;
-    line-height: 1.5;
+    font-size: 0.76rem;
+    min-height: 3.3rem;
   }
 }

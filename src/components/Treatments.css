@@ -175,8 +175,8 @@
 }
 
 .treatment-desc {
-  font-size: 0.56rem;
-  line-height: 1.25;
+  font-size: 0.85rem;
+  line-height: 1.4;
   color: #4c5968;
   margin-bottom: 0.6rem;
 }
@@ -184,8 +184,8 @@
 .read-more-pill {
   margin-top: auto;
   margin-bottom: 0.15rem;
-  font-size: 0.52rem;
-  padding: 0.28rem 1.1rem;
+  font-size: 0.72rem;
+  padding: 0.4rem 1.1rem;
   letter-spacing: 0.15px;
   text-transform: none;
 }

@@ -22,8 +22,17 @@
   align-items: center;
 }
 
-.contact-info-top span {
+.contact-info-top span,
+.contact-info-top .top-location-link {
   margin-right: 20px;
+}
+
+.contact-info-top .top-location-link {
+  color: inherit;
+}
+
+.contact-info-top .top-location-link:hover {
+  color: var(--secondary);
 }
 
 .social-links-top {
@@ -95,6 +104,10 @@
 
 .mobile-toggle {
   display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  background: transparent;
   color: white;
   cursor: pointer;
 }
@@ -118,10 +131,10 @@
 }
 
 .header.medical-mode .top-bar {
-  height: 0;
-  padding: 0;
-  opacity: 0;
-  overflow: hidden;
+  height: auto;
+  padding: 0.5rem 0;
+  opacity: 1;
+  overflow: visible;
 }
 
 .header.scrolled .main-nav {
@@ -238,7 +251,8 @@
     gap: 0.15rem;
   }
 
-  .contact-info-top span {
+  .contact-info-top span,
+  .contact-info-top .top-location-link {
     margin-right: 0;
     font-size: 0.75rem;
     line-height: 1.3;
@@ -258,17 +272,52 @@
   }
 
   .nav-links a {
+    display: flex;
     font-size: 0.85rem;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.3;
   }
 
   .mobile-toggle {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 auto;
     padding: 0.2rem;
+  }
+
+  .mobile-toggle:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
   }
 }
 
 @media (max-width: 480px) {
   .top-bar {
-    display: none;
+    padding: 0.35rem 0;
+  }
+
+  .top-bar-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .contact-info-top .top-location-link {
+    display: block;
+    max-width: calc(100vw - 4.5rem);
+    overflow-wrap: anywhere;
+    font-size: 0.68rem;
+  }
+
+  .social-links-top {
+    flex: 0 0 auto;
+  }
+
+  .social-links-top a {
+    display: inline-flex;
+    padding: 0.3rem;
   }
 
   .main-nav {
@@ -277,7 +326,8 @@
 
   .logo {
     gap: 8px;
-    font-size: 1.05rem;
+    font-size: clamp(0.82rem, 4vw, 1.05rem);
+    letter-spacing: 0.2px;
   }
 
   .logo svg {
@@ -286,7 +336,7 @@
   }
 
   .nav-links {
-    max-height: calc(100vh - 70px);
+    max-height: calc(100dvh - 110px);
     overflow-y: auto;
   }
 }

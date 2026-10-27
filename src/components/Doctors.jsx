@@ -3,6 +3,12 @@ import './Doctors.css';
 
 const Doctors = () => {
   const base = import.meta.env.BASE_URL;
+  const doctors = [
+    { name: 'Dr. Neha Mehta', role: 'Dental Surgeon', image: 'mam.jpg' },
+    { name: 'Dr. Amit Mehta', role: 'Consultant Physician & Intensivist', image: 'sir.jpg' },
+    { name: 'Dr. Shaleen', role: 'MDS - Conservative Dentistry and Endodontics', image: 'Dr. Shaleen.jpg' },
+    { name: 'Dr. Gaurav Chouhan', role: 'Consultant Orthodontist', image: 'Dr. Gaurav Chouhan.jpg' },
+  ];
 
   return (
     <section id="doctors" className="doctors-section">
@@ -15,33 +21,21 @@ const Doctors = () => {
         </div>
 
         <div className="doctors-grid">
-          <article className="doctor-card fade-in">
-            <div className="doctor-image-wrap">
-              <img src={`${base}mam.jpg`} alt="Lead dentist in clinic" className="doctor-image" />
-            </div>
-            <div className="doctor-content">
-              <h3 className="doctor-name">Dr. Neha Mehta</h3>
-              <p className="doctor-role">Cosmetic and Restorative Dentistry</p>
-              <p className="doctor-description">
-                Dr. Neha focuses on smile design, fillings, crowns, and full-mouth restoration plans. Every treatment is
-                tailored for comfort, precision, and long-term oral health.
-              </p>
-            </div>
-          </article>
-
-          <article className="doctor-card fade-in">
-            <div className="doctor-image-wrap">
-              <img src={`${base}sir.jpg`} alt="Dentist" className="doctor-image" />
-            </div>
-            <div className="doctor-content">
-              <h3 className="doctor-name">Dr. Amit Mehta</h3>
-              <p className="doctor-role">Preventive and Family Dentistry</p>
-              <p className="doctor-description">
-                Dr. Amit provides preventive care, routine checkups, and family-focused treatment planning, helping patients
-                of all ages maintain healthy teeth and confident smiles.
-              </p>
-            </div>
-          </article>
+          {doctors.map((doctor) => (
+            <article className="doctor-card fade-in" key={doctor.name}>
+              <div className="doctor-image-wrap">
+                <img
+                  src={`${base}${doctor.image}`}
+                  alt={doctor.name}
+                  className="doctor-image"
+                />
+              </div>
+              <div className="doctor-content">
+                <h3 className="doctor-name">{doctor.name}</h3>
+                <p className="doctor-role">{doctor.role}</p>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>

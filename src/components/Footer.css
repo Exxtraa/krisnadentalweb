@@ -10,8 +10,8 @@
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr 1fr 1.5fr;
-  gap: 3rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.5vw, 3rem);
   margin-bottom: 3rem;
 }
 
@@ -28,6 +28,7 @@
 .footer-text {
   margin-bottom: 2rem;
   line-height: 1.6;
+  overflow-wrap: anywhere;
 }
 
 .social-links {
@@ -78,6 +79,16 @@
   align-items: flex-start;
   gap: 15px;
   margin-bottom: 15px;
+  overflow-wrap: anywhere;
+}
+
+.contact-list li span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-icon {
+  flex: 0 0 auto;
 }
 
 .contact-icon {
@@ -99,11 +110,11 @@
   font-size: 0.85rem;
 }
 
-.back-to-top {
+.whatsapp-float {
   position: fixed;
-  bottom: 30px;
-  right: 30px;
-  background-color: var(--primary);
+  bottom: max(16px, env(safe-area-inset-bottom));
+  right: max(16px, env(safe-area-inset-right));
+  background-color: #25d366;
   color: white;
   width: 50px;
   height: 50px;
@@ -111,15 +122,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  cursor: pointer;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
   z-index: 1000;
   transition: all 0.3s ease;
-  border: none;
 }
 
-.back-to-top:hover {
-  background-color: var(--secondary);
+.whatsapp-float:hover {
+  background-color: #1faa54;
   transform: translateY(-5px);
 }
 
@@ -174,7 +183,7 @@
     font-size: 0.78rem;
   }
 
-  .back-to-top {
+  .whatsapp-float {
     width: 44px;
     height: 44px;
     bottom: 16px;

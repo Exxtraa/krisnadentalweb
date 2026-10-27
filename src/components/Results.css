@@ -195,7 +195,11 @@
   }
 
   .comparison-before img {
-    width: 100vw;
+    width: calc(100vw - 2rem);
+  }
+
+  .comparison-before {
+    max-width: 100%;
   }
 
   .comparison-container {
@@ -230,6 +234,10 @@
   .comparison-container {
     margin-bottom: -42px;
     border-radius: 6px;
+  }
+
+  .comparison-before img {
+    width: calc(100vw - 1.8rem);
   }
 
   .comparison-handle {
