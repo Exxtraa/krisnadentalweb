@@ -5,6 +5,7 @@ import Treatments from '../components/Treatments';
 import Doctors from '../components/Doctors';
 import Reviews from '../components/Reviews';
 import Journey from '../components/Journey';
+import ClinicGallery from '../components/ClinicGallery';
 import Services from '../components/Services';
 import BookingWidget from '../components/BookingWidget';
 
@@ -17,6 +18,7 @@ const HomePage = () => {
       <Doctors />
       <Reviews />
       <Journey />
+      <ClinicGallery />
       <Services />
       <BookingWidget />
     </>

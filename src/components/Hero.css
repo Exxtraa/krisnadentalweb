@@ -91,7 +91,7 @@
 
 .booking-link {
   text-decoration: none;
-  color: inherit;
+  color: white;
 }
 
 .info-box:hover {
@@ -125,7 +125,7 @@
 .info-text .phone-number {
   font-size: 1.5rem;
   margin-top: 5px;
-  color: var(--secondary);
+  color: white;
 }
 
 .info-icon-wrapper {
@@ -170,7 +170,7 @@
     min-height: 100svh;
     height: auto;
     align-items: flex-start;
-    padding-top: 7.5rem;
+    padding-top: 8rem;
     flex-direction: column;
   }
 
@@ -230,8 +230,8 @@
 
 @media (max-width: 768px) {
   .hero-section {
-    padding-top: 6.8rem;
-    padding-bottom: 0;
+    padding-top: 8rem;
+    padding-bottom: 5rem;
   }
 
   .hero-title {
@@ -258,8 +258,8 @@
 
 @media (max-width: 480px) {
   .hero-section {
-    padding-top: 5.6rem;
-    padding-bottom: 0;
+    padding-top: 7.5rem;
+    padding-bottom: 5rem;
     background-position: 62% center;
   }
 
@@ -280,12 +280,25 @@
   }
 
   .hero-bottom-bar {
-    margin-top: 0;
+    margin-top: auto;
+    background: transparent;
+    backdrop-filter: none;
   }
 
   .info-box {
-    padding: 1.2rem 0.95rem;
-    min-height: 90px;
+    padding: 0.9rem 0.95rem;
+    min-height: 76px;
+    background: rgba(8, 20, 40, 0.92);
+    border-bottom-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .info-box:hover {
+    background: rgba(8, 20, 40, 0.92);
+  }
+
+  .info-box.primary-bg,
+  .info-box.primary-bg:hover {
+    background: var(--primary);
   }
 
   .info-text h3 {

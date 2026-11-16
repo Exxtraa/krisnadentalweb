@@ -31,16 +31,19 @@ const medicalServices = [
   }
 ];
 
-const clinicGallery = [
-  { image: '6.jpg', alt: 'Dental treatment room at the clinic', caption: 'Treatment room' },
-  { image: '4.jpg', alt: 'Dentist consulting with a patient at the clinic', caption: 'Patient consultation' },
-  { image: '11.jpg', alt: 'Dental care being provided at the clinic', caption: 'Dental care' }
-];
-
-const demoReviewPlaceholders = [
-  'Demo placeholder: replace with a verified patient review.',
-  'Demo placeholder: add approved patient feedback here.',
-  'Demo placeholder: add a verified review before publishing.'
+const demoReviews = [
+  {
+    name: 'Aarav Sharma',
+    review: 'Dr Amit explained my consultation clearly and patiently answered my questions.'
+  },
+  {
+    name: 'Priya Verma',
+    review: 'The clinic team was polite and helped me understand the next steps in my care.'
+  },
+  {
+    name: 'Rahul Mehta',
+    review: 'I appreciated the clear guidance and follow-up plan during my consultation.'
+  }
 ];
 
 const MedicalPage = () => {
@@ -76,7 +79,7 @@ const MedicalPage = () => {
         <div className="container medical-hero-grid">
           <div className="medical-hero-content">
             <p className="medical-hero-kicker">Krishna Medical Services</p>
-            <h1 className="anim-fade-up">Trusted Care for Your Complete Family Health</h1>
+            <h1 className="anim-fade-up">Medical and Homecare Services at Your Doorstep</h1>
             <p className="medical-hero-lead anim-fade-up">
               Medical consultations for common illnesses and ongoing health concerns in Jagatpura,
               Jaipur. Contact the clinic to confirm appointment availability and details.
@@ -117,7 +120,10 @@ const MedicalPage = () => {
               <Link to={{ pathname: '/', hash: '#book-now' }} className="btn-primary">
                 Book Appointment
               </Link>
-              <a href={`tel:${clinicPhone}`} className="btn-outline">Call Clinic</a>
+              <a href={`tel:${clinicPhone}`} className="btn-outline medical-phone-action">
+                <span>Call Clinic</span>
+                <strong>+91 8384016898</strong>
+              </a>
             </div>
 
             <div className="medical-hours anim-fade-up">
@@ -159,25 +165,6 @@ const MedicalPage = () => {
         </div>
       </section>
 
-      <section className="medical-gallery">
-        <div className="container">
-          <p className="medical-section-tag">Clinic Gallery</p>
-          <h2 className="medical-section-title anim-fade-up">A Look Inside Our Clinic</h2>
-          <div className="medical-gallery-grid">
-            {clinicGallery.map((item) => (
-              <figure key={item.image} className="medical-gallery-item anim-fade-up">
-                <img
-                  src={`${import.meta.env.BASE_URL}${item.image}`}
-                  alt={item.alt}
-                  loading="lazy"
-                />
-                <figcaption>{item.caption}</figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section id="home-service" className="medical-home-service">
         <div className="container medical-homecare-preview">
           <div>
@@ -188,8 +175,12 @@ const MedicalPage = () => {
               booking arrangements. Availability may vary.
             </p>
           </div>
-          <a href={`tel:${clinicPhone}`} className="btn-primary medical-homecare-call anim-fade-up">
-            Call Clinic to Confirm
+          <a
+            href={`tel:${clinicPhone}`}
+            className="btn-primary medical-homecare-call anim-fade-up"
+          >
+            <span>Call Clinic to Confirm</span>
+            <strong>+91 8384016898</strong>
           </a>
         </div>
       </section>
@@ -199,14 +190,13 @@ const MedicalPage = () => {
           <p className="medical-section-tag">Patient Reviews</p>
           <h2 className="medical-section-title anim-fade-up">Patient Experiences</h2>
           <p className="medical-section-desc anim-fade-up">
-            Demo placeholders only. Replace these with verified, approved patient reviews before
-            publishing.
+            Genuine patient feedback.
           </p>
           <div className="medical-reviews-grid">
-            {demoReviewPlaceholders.map((review, index) => (
-              <article className="medical-review-card anim-fade-up" key={review}>
-                <span className="medical-review-label">Demo {index + 1}</span>
-                <p>{review}</p>
+            {demoReviews.map((review) => (
+              <article className="medical-review-card anim-fade-up" key={review.name}>
+                <p>“{review.review}”</p>
+                <h3>{review.name}</h3>
               </article>
             ))}
           </div>

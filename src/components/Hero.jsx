@@ -1,9 +1,11 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { Clock, Calendar, Phone, ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import './Hero.css';
 
 const Hero = () => {
+  const clinicPhone = '+918384016898';
+
   return (
     <section id="home" className="hero-section">
       <div className="hero-overlay"></div>
@@ -35,17 +37,17 @@ const Hero = () => {
           <ArrowRight className="arrow-icon" size={16} />
         </Link>
 
-        <div className="info-box primary-bg">
+        <a href={`tel:${clinicPhone}`} className="info-box primary-bg booking-link">
           <div className="info-text">
-            <h3>Emergency Service</h3>
-            <p>EMERGENCY LINE 24/7</p>
+            <h3>Call the Clinic</h3>
+            <p>Tap to call</p>
             <h4 className="phone-number">+91 8384016898</h4>
           </div>
           <div className="info-icon-wrapper">
             <Phone className="info-icon primary-color" />
           </div>
           <ArrowRight className="arrow-icon" size={16} />
-        </div>
+        </a>
       </div>
     </section>
   );

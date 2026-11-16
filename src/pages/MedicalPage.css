@@ -94,6 +94,20 @@
   color: var(--m-primary);
 }
 
+.medical-phone-action,
+.medical-homecare-call {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.35;
+}
+
+.medical-phone-action strong,
+.medical-homecare-call strong {
+  font-size: 0.86em;
+}
+
 .medical-hero-actions .btn-outline:hover,
 .medical-consultation-actions .btn-outline:hover,
 .medical-homecare-actions .btn-outline:hover {
@@ -202,46 +216,6 @@
   font-size: 0.93rem;
 }
 
-.medical-gallery {
-  background: #fff;
-}
-
-.medical-gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  margin-top: 1.4rem;
-}
-
-.medical-gallery-item {
-  min-width: 0;
-  margin: 0;
-  overflow: hidden;
-  background: #fff;
-  border: 1px solid var(--m-border);
-  border-radius: 1rem;
-  box-shadow: var(--m-shadow-sm);
-}
-
-.medical-gallery-item img {
-  display: block;
-  width: 100%;
-  height: 260px;
-  object-fit: cover;
-  transition: transform 0.3s ease;
-}
-
-.medical-gallery-item:hover img {
-  transform: scale(1.04);
-}
-
-.medical-gallery-item figcaption {
-  padding: 0.75rem 1rem;
-  color: var(--m-text);
-  font-size: 0.9rem;
-  font-weight: 600;
-}
-
 .medical-homecare-preview {
   display: flex;
   align-items: center;
@@ -346,9 +320,6 @@
     height: min(58vw, 420px);
   }
 
-  .medical-gallery-item img {
-    height: 220px;
-  }
 }
 
 @media (max-width: 768px) {
@@ -372,7 +343,6 @@
 
 @media (max-width: 520px) {
   .medical-facility-grid,
-  .medical-gallery-grid,
   .medical-reviews-grid {
     grid-template-columns: 1fr;
   }
@@ -381,10 +351,6 @@
     align-items: flex-start;
     flex-direction: column;
     gap: 1.2rem;
-  }
-
-  .medical-gallery-item img {
-    height: 240px;
   }
 
   .medical-hero-actions,

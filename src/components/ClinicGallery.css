@@ -1,0 +1,79 @@
+.clinic-gallery-section {
+  padding: 5rem 0;
+  background: #fff;
+}
+
+.clinic-gallery-tag {
+  margin-bottom: 0.7rem;
+  color: var(--primary);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.clinic-gallery-title {
+  margin-bottom: 1.5rem;
+  color: #1f2c3a;
+  font-size: clamp(1.8rem, 3.2vw, 3rem);
+  line-height: 1.14;
+  text-align: center;
+}
+
+.clinic-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.clinic-gallery-card {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e1e8ef;
+  border-radius: 1rem;
+  box-shadow: 0 4px 16px rgba(4, 44, 65, 0.08);
+}
+
+.clinic-gallery-card img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.clinic-gallery-card:hover img {
+  transform: scale(1.04);
+}
+
+.clinic-gallery-card figcaption {
+  padding: 0.75rem 1rem;
+  color: #1f2c3a;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .clinic-gallery-card img {
+    height: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .clinic-gallery-section {
+    padding: 4rem 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .clinic-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .clinic-gallery-card img {
+    height: 240px;
+  }
+}

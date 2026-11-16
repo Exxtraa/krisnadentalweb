@@ -11,7 +11,14 @@ const Footer = () => {
           
           {/* Column 1: Clinic Info */}
           <div className="footer-col fade-in">
-            <h3 className="footer-logo">🦷 Krishna Dental & Medical hub</h3>
+            <h3 className="footer-logo">
+              <img
+                src={`${import.meta.env.BASE_URL}krishna-clinic-logo.jpg`}
+                alt=""
+                className="footer-logo-image"
+              />
+              <span>Krishna Dental &amp; Medical hub</span>
+            </h3>
             <p className="footer-text">
               Dental, medical and homecare services in Jagatpura, Jaipur.
             </p>
@@ -44,8 +51,10 @@ const Footer = () => {
                 <span>Shiksha vihar, A-9, Ram Nagariya Rd, near SKIT, Jagatpura, Jaipur, Rajasthan 302017</span>
               </li>
               <li>
-                <Phone size={20} className="contact-icon" />
-                <span>+91 8384016898</span>
+                <a href="tel:+918384016898" className="footer-phone-link">
+                  <Phone size={20} className="contact-icon" />
+                  <span>+91 8384016898</span>
+                </a>
               </li>
             </ul>
           </div>
@@ -71,18 +80,50 @@ const Footer = () => {
 
         <div className="footer-bottom text-center">
           <p>&copy; {new Date().getFullYear()} Krishna Dental & Medical hub. All Rights Reserved.</p>
+          <nav className="footer-crawler-links" aria-label="Crawler information">
+            <a href={`${import.meta.env.BASE_URL}robots.txt`}>Robots.txt</a>
+            <a href={`${import.meta.env.BASE_URL}llms.txt`}>AI/LLM information</a>
+          </nav>
         </div>
       </div>
 
-      <a
-        href="https://wa.me/918384016898?text=Hello%2C%20I%20have%20a%20dental%20enquiry.%20Could%20you%20please%20share%20information%20about%20your%20dental%20services%3F"
-        className="whatsapp-float"
-        target="_blank"
-        rel="noreferrer"
-        aria-label="Send a dental enquiry on WhatsApp"
-      >
-        <MessageCircle size={24} />
-      </a>
+      <div className="floating-contact-group">
+        <Link
+          to="/medical"
+          className="homecare-float-link"
+          aria-label="Need services at your home? Go to Homecare"
+        >
+          Need services at your home?
+        </Link>
+        <a
+          href="https://wa.me/918384016898?text=Hello%2C%20I%20have%20a%20dental%20enquiry.%20Could%20you%20please%20share%20information%20about%20your%20dental%20services%3F"
+          className="whatsapp-float"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Send a dental enquiry on WhatsApp"
+        >
+          <svg
+            viewBox="0 0 32 32"
+            width="24"
+            height="24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path
+              d="M16 3.5a12 12 0 0 0-10.3 18.2L4.2 28l6.5-1.7A12 12 0 1 0 16 3.5Z"
+              fill="none"
+              stroke="currentColor"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth="2"
+            />
+            <path
+              d="M21.2 18.2c-.3-.15-1.8-.9-2.1-1-.3-.1-.5-.15-.7.15-.2.3-.8 1-.95 1.2-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+      </div>
 
     </footer>
   );

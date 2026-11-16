@@ -156,3 +156,10 @@
     display: none;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .review-track {
+    animation: none;
+    transform: none;
+  }
+}

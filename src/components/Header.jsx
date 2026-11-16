@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Stethoscope, Menu, X, Navigation } from 'lucide-react';
+import { Menu, X, Navigation } from 'lucide-react';
 import './Header.css';
 
 const Header = () => {
@@ -52,8 +52,14 @@ const Header = () => {
       <div className="main-nav">
         <div className="container nav-inner">
           <Link to="/" className="logo">
-            <Stethoscope size={32} color={scrolled || isMedicalRoute ? 'var(--primary)' : 'white'} />
-            <span style={{ color: scrolled || isMedicalRoute ? '#000' : 'white' }}>Krishna Dental & Medical hub</span>
+            <img
+              src={`${import.meta.env.BASE_URL}krishna-clinic-logo.jpg`}
+              alt=""
+              className="logo-image"
+            />
+            <span style={{ color: scrolled || isMedicalRoute ? '#000' : 'white' }}>
+              Krishna Dental &amp; Medical hub
+            </span>
           </Link>
           
           <div id="primary-navigation" className={`nav-links ${menuOpen ? 'open' : ''}`}>

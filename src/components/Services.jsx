@@ -3,8 +3,6 @@ import { Play } from 'lucide-react';
 import './Services.css';
 
 const Services = () => {
-  const base = import.meta.env.BASE_URL;
-
   return (
     <section className="services-section">
       <div className="container">
@@ -15,7 +13,7 @@ const Services = () => {
             <span role="img" aria-label="tooth">🦷</span>
           </div>
           <p className="feature-desc">
-            At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga.
+            From routine check-ups and preventive guidance to restorative and cosmetic treatments, we help you understand your options and make informed decisions about your oral health. Every visit starts with a conversation about your needs and a care plan tailored to you.
           </p>
           <button className="read-more-pill mt-4">READ MORE</button>
         </div>
