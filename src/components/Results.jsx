@@ -57,8 +57,8 @@ const Results = () => {
       <div className="stats-strip">
         <div className="container stats-container fade-in">
           <div className="stat-item">
-            <h3 className="stat-number">25%</h3>
-            <p className="stat-label">WHITER TEETH</p>
+            <h3 className="stat-number">8X</h3>
+            <p className="stat-label">BRIGHTER SMILE</p>
           </div>
           <div className="stat-item">
             <h3 className="stat-number">1.5K</h3>
