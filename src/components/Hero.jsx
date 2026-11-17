@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import './Hero.css';
 
 const Hero = () => {
-  const clinicPhone = '+918384016898';
+  const clinicPhone = '+918741089138';
 
   return (
     <section id="home" className="hero-section">
@@ -41,7 +41,7 @@ const Hero = () => {
           <div className="info-text">
             <h3>Call the Clinic</h3>
             <p>Tap to call</p>
-            <h4 className="phone-number">+91 8384016898</h4>
+            <h4 className="phone-number">+91 87410 89138</h4>
           </div>
           <div className="info-icon-wrapper">
             <Phone className="info-icon primary-color" />

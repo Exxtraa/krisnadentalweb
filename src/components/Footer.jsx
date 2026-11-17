@@ -4,6 +4,9 @@ import { MapPin, Phone, Globe, Navigation, Camera, MessageCircle } from 'lucide-
 import './Footer.css';
 
 const Footer = () => {
+  const clinicPhone = '+918741089138';
+  const alternatePhone = '+919887136874';
+
   return (
     <footer className="footer-section">
       <div className="container">
@@ -51,9 +54,15 @@ const Footer = () => {
                 <span>Shiksha vihar, A-9, Ram Nagariya Rd, near SKIT, Jagatpura, Jaipur, Rajasthan 302017</span>
               </li>
               <li>
-                <a href="tel:+918384016898" className="footer-phone-link">
+                <a href={`tel:${clinicPhone}`} className="footer-phone-link">
                   <Phone size={20} className="contact-icon" />
-                  <span>+91 8384016898</span>
+                  <span>+91 87410 89138</span>
+                </a>
+              </li>
+              <li>
+                <a href={`tel:${alternatePhone}`} className="footer-phone-link">
+                  <Phone size={20} className="contact-icon" />
+                  <span>Alternate: +91 98871 36874</span>
                 </a>
               </li>
             </ul>
@@ -96,7 +105,7 @@ const Footer = () => {
           Need services at your home?
         </Link>
         <a
-          href="https://wa.me/918384016898?text=Hello%2C%20I%20have%20a%20dental%20enquiry.%20Could%20you%20please%20share%20information%20about%20your%20dental%20services%3F"
+          href="https://wa.me/918741089138?text=Hello%2C%20I%20have%20a%20dental%20enquiry.%20Could%20you%20please%20share%20information%20about%20your%20dental%20services%3F"
           className="whatsapp-float"
           target="_blank"
           rel="noreferrer"

@@ -1,8 +1,9 @@
 import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
+import { homecareReviews } from '../data/reviews';
 import './MedicalPage.css';
 
-const clinicPhone = '+918384016898';
+const clinicPhone = '+918741089138';
 
 const medicalServices = [
   {
@@ -28,21 +29,6 @@ const medicalServices = [
   {
     title: 'Post-Hospital Follow-Up',
     description: 'Medication review and recovery planning after hospital discharge.'
-  }
-];
-
-const demoReviews = [
-  {
-    name: 'Aarav Sharma',
-    review: 'Dr Amit explained my consultation clearly and patiently answered my questions.'
-  },
-  {
-    name: 'Priya Verma',
-    review: 'The clinic team was polite and helped me understand the next steps in my care.'
-  },
-  {
-    name: 'Rahul Mehta',
-    review: 'I appreciated the clear guidance and follow-up plan during my consultation.'
   }
 ];
 
@@ -122,7 +108,7 @@ const MedicalPage = () => {
               </Link>
               <a href={`tel:${clinicPhone}`} className="btn-outline medical-phone-action">
                 <span>Call Clinic</span>
-                <strong>+91 8384016898</strong>
+                <strong>+91 87410 89138</strong>
               </a>
             </div>
 
@@ -180,7 +166,7 @@ const MedicalPage = () => {
             className="btn-primary medical-homecare-call anim-fade-up"
           >
             <span>Call Clinic to Confirm</span>
-            <strong>+91 8384016898</strong>
+            <strong>+91 87410 89138</strong>
           </a>
         </div>
       </section>
@@ -190,11 +176,15 @@ const MedicalPage = () => {
           <p className="medical-section-tag">Patient Reviews</p>
           <h2 className="medical-section-title anim-fade-up">Patient Experiences</h2>
           <p className="medical-section-desc anim-fade-up">
-            Genuine patient feedback.
+            Patient feedback shared about visits to Krishna Dental &amp; Medical Hub.
           </p>
           <div className="medical-reviews-grid">
-            {demoReviews.map((review) => (
+            {homecareReviews.map((review) => (
               <article className="medical-review-card anim-fade-up" key={review.name}>
+                <span className="medical-review-rating" aria-label="5 out of 5 stars">
+                  {review.rating}
+                </span>
+                <span className="medical-review-label">{review.treatment}</span>
                 <p>“{review.review}”</p>
                 <h3>{review.name}</h3>
               </article>

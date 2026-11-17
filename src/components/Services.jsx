@@ -53,17 +53,16 @@ const Services = () => {
             
             <div className="spec-list-grid">
               <div className="spec-list-col">
-                <p>Teeth Whiteningy</p>
-                <p>Office Procedures</p>
-                <p>Sinus/Skull Base Surgery</p>
-                <p>Teeth Cleaning</p>
-                <p className="active-link">Cavity Protection ↗</p>
+                <p>Dental Surgery</p>
+                <p>Dental Crowns &amp; Restorations</p>
+                <p>Dentofacial Orthopedics</p>
+                <p>Root Canal Treatment</p>
               </div>
               <div className="spec-list-col">
-                <p>Pediatric ENT</p>
-                <p>Otolaryngology</p>
-                <p>Otologic Surgery</p>
-                <p>Teeth Whitening</p>
+                <p>Teeth Cleaning &amp; Preventive Care</p>
+                <p>Cavity Care &amp; Fillings</p>
+                <p>Implants &amp; Restorations</p>
+                <p>Tooth Extractions</p>
               </div>
             </div>
           </div>
