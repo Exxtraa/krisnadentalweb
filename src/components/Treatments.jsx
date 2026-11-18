@@ -52,7 +52,7 @@ const Treatments = () => {
             <div className="treatment-card treatment-pediatric fade-in">
               <h3 className="treatment-title">Pediatric Dentistry</h3>
               <p className="treatment-desc">
-                Comfortable aligners and modern braces tailored to all ages. We make it easier to achieve a perfectly aligned smile with advanced orthodontic care.
+                Pediatric dentistry focuses on the oral health of infants, children, and teenagers, providing gentle, specialized dental care tailored to their growing smiles.
               </p>
               <button className="read-more-pill">See Details</button>
             </div>
