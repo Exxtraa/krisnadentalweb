@@ -5,7 +5,7 @@ const clinicGallery = [
   {
     image: 'clinic-gallery-01.jpg',
     alt: 'Dentist treating a patient in the clinic',
-    caption: 'Patient care'
+    caption: 'Dental care'
   },
   {
     image: 'clinic-gallery-02.jpg',
@@ -30,7 +30,7 @@ const clinicGallery = [
   {
     image: 'clinic-gallery-06.jpg',
     alt: 'Dentist providing care to a patient',
-    caption: 'Dental care'
+    caption: 'Patient care'
   }
 ];
 
