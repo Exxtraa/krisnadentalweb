@@ -14,7 +14,7 @@ const Doctors = () => {
     <section id="doctors" className="doctors-section">
       <div className="container">
         <div className="doctors-header fade-in">
-          <h2 className="doctors-title">Our Dentists</h2>
+          <h2 className="doctors-title">Meet the Dentists</h2>
           <p className="doctors-subtitle">
             Meet our experienced doctors who combine advanced dental techniques with a gentle, patient-first approach.
           </p>
