@@ -1,7 +1,72 @@
-import React from 'react';
+import React, { useState } from 'react';
 import './Treatments.css';
 
 const Treatments = () => {
+  const [openCard, setOpenCard] = useState(null);
+
+  const treatments = [
+    {
+      id: 'preventive',
+      title: 'Preventive Care',
+      description: 'Regular check-ups, professional cleanings, and oral health guidance designed to keep your teeth and gums healthy. Prevention is the key to long-lasting smiles.',
+      className: 'treatment-preventive'
+    },
+    {
+      id: 'cosmetic',
+      title: 'Cosmetic Dentistry',
+      description: 'From whitening to veneers, our cosmetic solutions are crafted to enhance your natural beauty and give you a confident, radiant smile.',
+      className: 'treatment-cosmetic'
+    },
+    {
+      id: 'orthodontics',
+      title: 'Orthodontics',
+      description: 'Comfortable aligners and modern braces tailored to all ages. We make it easier to achieve a perfectly aligned smile with advanced orthodontic care.',
+      className: 'treatment-orthodontics'
+    },
+    {
+      id: 'oral',
+      title: 'Oral Surgery',
+      description: 'Our specialists perform everything from simple extractions to advanced surgeries with precision and care, using modern techniques for lasting oral health and fast recovery.',
+      className: 'treatment-oral'
+    },
+    {
+      id: 'pediatric',
+      title: 'Pediatric Dentistry',
+      description: 'Pediatric dentistry focuses on the oral health of infants, children, and teenagers, providing gentle, specialized dental care tailored to their growing smiles.',
+      className: 'treatment-pediatric'
+    },
+    {
+      id: 'implants',
+      title: 'Implants & Restorations',
+      description: 'Using modern materials and digital planning, we restore missing or damaged teeth with natural-looking, durable results that improve both function and appearance.',
+      className: 'treatment-implants'
+    }
+  ];
+
+  const toggleDetails = (id) => {
+    setOpenCard((current) => (current === id ? null : id));
+  };
+
+  const renderCard = (treatment) => (
+    <div
+      className={`treatment-card ${treatment.className} fade-in ${openCard === treatment.id ? 'details-open' : ''}`}
+      key={treatment.id}
+    >
+      <h3 className="treatment-title">{treatment.title}</h3>
+      <div className="treatment-details">
+        <p className="treatment-desc">{treatment.description}</p>
+      </div>
+      <button
+        type="button"
+        className="read-more-pill"
+        aria-expanded={openCard === treatment.id}
+        onClick={() => toggleDetails(treatment.id)}
+      >
+        {openCard === treatment.id ? 'Hide Details' : 'See Details'}
+      </button>
+    </div>
+  );
+
   return (
     <section id="services" className="treatments-section">
       <div className="container relative-container">
@@ -11,59 +76,21 @@ const Treatments = () => {
 
         <div className="treatments-masonry">
           <div className="masonry-col">
-            <div className="treatment-card treatment-preventive fade-in">
-              <h3 className="treatment-title">Preventive Care</h3>
-              <p className="treatment-desc">
-                Regular check-ups, professional cleanings, and oral health guidance designed to keep your teeth and gums healthy. Prevention is the key to long-lasting smiles.
-              </p>
-              <button className="read-more-pill">See Details</button>
-            </div>
-
-            <div className="treatment-card treatment-cosmetic fade-in">
-              <h3 className="treatment-title">Cosmetic Dentistry</h3>
-              <p className="treatment-desc">
-                From whitening to veneers, our cosmetic solutions are crafted to enhance your natural beauty and give you a confident, radiant smile.
-              </p>
-              <button className="read-more-pill">See Details</button>
-            </div>
+            {renderCard(treatments[0])}
+            {renderCard(treatments[1])}
           </div>
 
           <div className="masonry-col col-offset-bottom">
-            <div className="treatment-card treatment-orthodontics fade-in">
-              <h3 className="treatment-title">Orthodontics</h3>
-              <p className="treatment-desc">
-                Comfortable aligners and modern braces tailored to all ages. We make it easier to achieve a perfectly aligned smile with advanced orthodontic care.
-              </p>
-              <button className="read-more-pill">See Details</button>
-            </div>
+            {renderCard(treatments[2])}
           </div>
 
           <div className="masonry-col col-offset-top">
-            <div className="treatment-card treatment-oral fade-in">
-              <h3 className="treatment-title">Oral Surgery</h3>
-              <p className="treatment-desc">
-                Our specialists perform everything from simple extractions to advanced surgeries with precision and care, using modern techniques for lasting oral health and fast recovery.
-              </p>
-              <button className="read-more-pill">See Details</button>
-            </div>
+            {renderCard(treatments[3])}
           </div>
 
           <div className="masonry-col">
-            <div className="treatment-card treatment-pediatric fade-in">
-              <h3 className="treatment-title">Pediatric Dentistry</h3>
-              <p className="treatment-desc">
-                Pediatric dentistry focuses on the oral health of infants, children, and teenagers, providing gentle, specialized dental care tailored to their growing smiles.
-              </p>
-              <button className="read-more-pill">See Details</button>
-            </div>
-
-            <div className="treatment-card treatment-implants fade-in">
-              <h3 className="treatment-title">Implants &amp; Restorations</h3>
-              <p className="treatment-desc">
-                Using modern materials and digital planning, we restore missing or damaged teeth with natural-looking, durable results that improve both function and appearance.
-              </p>
-              <button className="read-more-pill">See Details</button>
-            </div>
+            {renderCard(treatments[4])}
+            {renderCard(treatments[5])}
           </div>
         </div>
       </div>
