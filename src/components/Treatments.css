@@ -191,27 +191,27 @@
 }
 
 .treatment-preventive {
-  --card-bg: url('/clinic-gallery-02.jpg');
+  --card-bg: url('/Screenshot 2026-03-27 010233.png');
 }
 
 .treatment-cosmetic {
-  --card-bg: url('/clinic-gallery-06.jpg');
+  --card-bg: url('/Screenshot 2026-03-27 010258.png');
 }
 
 .treatment-orthodontics {
-  --card-bg: url('/clinic-gallery-03.jpg');
+  --card-bg: url('/Screenshot 2026-03-27 010314.png');
 }
 
 .treatment-oral {
-  --card-bg: url('/clinic-gallery-05.jpg');
+  --card-bg: url('/Screenshot 2026-03-27 010241.png');
 }
 
 .treatment-pediatric {
-  --card-bg: url('/clinic-gallery-01.jpg');
+  --card-bg: url('/Screenshot 2026-03-27 010322.png');
 }
 
 .treatment-implants {
-  --card-bg: url('/clinic-gallery-04.jpg');
+  --card-bg: url('/Screenshot 2026-03-27 010402.png');
 }
 
 @media (max-width: 1160px) {

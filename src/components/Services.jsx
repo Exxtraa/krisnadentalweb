@@ -1,9 +1,8 @@
 import React from 'react';
+import { Play } from 'lucide-react';
 import './Services.css';
 
 const Services = () => {
-  const base = import.meta.env.BASE_URL;
-
   return (
     <section className="services-section">
       <div className="container">
@@ -49,7 +48,7 @@ const Services = () => {
 
           <div className="spec-content">
             <div className="spec-main-image-wrapper">
-              <img src={`${base}dental-clinic-main.jpg`} alt="Modern dental treatment room" className="spec-main-img shape-arch-custom" />
+              <img src="https://images.unsplash.com/photo-1631051103633-24959376b92d?q=80&w=465&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Specialized Treatment" className="spec-main-img shape-arch-custom" />
             </div>
             
             <div className="spec-list-grid">

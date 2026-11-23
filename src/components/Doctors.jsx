@@ -5,6 +5,7 @@ const Doctors = () => {
   const base = import.meta.env.BASE_URL;
   const doctors = [
     { name: 'Dr. Neha Mehta', role: 'Dental Surgeon', image: 'mam.jpg' },
+    { name: 'Dr. Amit Mehta', role: 'Consultant Physician & Intensivist', image: 'sir.jpg' },
     { name: 'Dr. Shaleen', role: 'MDS - Conservative Dentistry and Endodontics', image: 'Dr. Shaleen.jpg' },
     { name: 'Dr. Gaurav Chouhan', role: 'Consultant Orthodontist', image: 'Dr. Gaurav Chouhan.jpg' },
   ];
