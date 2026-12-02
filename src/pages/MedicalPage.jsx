@@ -8,27 +8,33 @@ const clinicPhone = '+918741089138';
 const medicalServices = [
   {
     title: 'Fever & Common Infections',
-    description: 'Assessment of fever and common infections, with investigations when needed.'
+    description: 'Assessment of fever and common infections, with investigations when needed.',
+    image: 'medical-fever-infections.png'
   },
   {
     title: 'Diabetes, BP & Thyroid Care',
-    description: 'Treatment review, monitoring and ongoing follow-up.'
+    description: 'Treatment review, monitoring and ongoing follow-up.',
+    image: 'medical-diabetes-bp-thyroid.jpg'
   },
   {
     title: 'Cough & Breathing Problems',
-    description: 'Assessment of respiratory symptoms and asthma/COPD follow-up.'
+    description: 'Assessment of respiratory symptoms and asthma/COPD follow-up.',
+    image: 'medical-cough-breathing.jpg'
   },
   {
     title: 'Digestive & General Medical Concerns',
-    description: 'Assessment of digestive symptoms, fatigue and other general medical complaints.'
+    description: 'Assessment of digestive symptoms, fatigue and other general medical complaints.',
+    image: 'medical-digestive-general.jpg'
   },
   {
     title: 'Senior Citizen Care',
-    description: 'Review of chronic conditions, medicines and everyday health concerns.'
+    description: 'Review of chronic conditions, medicines and everyday health concerns.',
+    image: 'medical-senior-care.jpg'
   },
   {
     title: 'Post-Hospital Follow-Up',
-    description: 'Medication review and recovery planning after hospital discharge.'
+    description: 'Medication review and recovery planning after hospital discharge.',
+    image: 'medical-post-hospital-follow-up.jpg'
   }
 ];
 
@@ -142,9 +148,16 @@ const MedicalPage = () => {
           <div className="medical-facility-grid">
             {medicalServices.map((service, index) => (
               <article key={service.title} className="medical-facility-card anim-fade-up">
-                <span className="medical-service-number">{String(index + 1).padStart(2, '0')}</span>
-                <h3>{service.title}</h3>
-                <p>{service.description}</p>
+                <img
+                  src={`${import.meta.env.BASE_URL}${service.image}`}
+                  alt={service.title}
+                  className="medical-facility-image"
+                />
+                <div className="medical-facility-content">
+                  <span className="medical-service-number">{String(index + 1).padStart(2, '0')}</span>
+                  <h3>{service.title}</h3>
+                  <p>{service.description}</p>
+                </div>
               </article>
             ))}
           </div>
