@@ -86,8 +86,8 @@ const MedicalPage = () => {
 
           <div className="medical-hero-image-wrap anim-fade-up">
             <img
-              src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/9369b87511b041ba40ea1c8ea49ba3dad39d4090.jpg"
-              alt="Doctor consulting with a patient"
+              src={`${import.meta.env.BASE_URL}medical-homecare-main.jpg`}
+              alt="Doctor consultation and homecare services"
               className="medical-hero-image"
             />
           </div>

@@ -124,14 +124,20 @@
 .medical-consultation-image {
   display: block;
   width: 100%;
-  height: clamp(300px, 42vw, 480px);
-  object-fit: cover;
   border-radius: 1.2rem;
   box-shadow: var(--m-shadow-lg);
 }
 
 .medical-hero-image {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
   object-position: center;
+}
+
+.medical-consultation-image {
+  height: clamp(300px, 42vw, 480px);
+  object-fit: cover;
 }
 
 .medical-consultation {
@@ -340,7 +346,6 @@
     order: -1;
   }
 
-  .medical-hero-image,
   .medical-consultation-image {
     height: min(58vw, 420px);
   }
@@ -356,7 +361,6 @@
     padding-top: 132px !important;
   }
 
-  .medical-hero-image,
   .medical-consultation-image {
     height: 310px;
   }
