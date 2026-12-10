@@ -133,7 +133,7 @@ const MedicalPage = () => {
 
           <div className="medical-consultation-image-wrap anim-fade-up">
             <img
-              src={`${import.meta.env.BASE_URL}sir.jpg`}
+              src={`${import.meta.env.BASE_URL}sir.png`}
               alt="Dr Amit Mehta, Consultant Physician and Intensivist"
               className="medical-consultation-image"
             />
